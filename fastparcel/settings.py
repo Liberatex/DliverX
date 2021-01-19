@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'core',
     'bootstrap4',
     'rest_framework',
-    'fastparcel',
+    'social_django',
     
     
     
@@ -69,6 +69,8 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
+                'social_django.context_processors.backends',
+                'social_django.context_processors.login_redirect',
             ],
             
         }, 
@@ -129,3 +131,16 @@ STATIC_URL = '/static/'
 
 LOGIN_URL ='/sign-in/'
 LOGIN_REDIRECT_URL ='/'
+
+AUTHENTICATION_BACKENDS = (
+    
+    'social_core.backends.facebook.FacebookOAuth2',
+    'django.contrib.auth.backends.ModelBackend',
+)
+
+SOCIAL_AUTH_FACEBOOK_KEY = "208376987598798"
+SOCIAL_AUTH_FACEBOOK_SECRET = "351649da35f487c57ee3e2c1928db172"
+SOCIAL_AUTH_FACEBOOK_SCOPE = ['email']
+SOCIAL_AUTH_FACEBOOK_PROFILE_EXTRA_PARAMS = {
+    'fields': 'id, name, email'
+}
