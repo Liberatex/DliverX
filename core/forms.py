@@ -10,7 +10,7 @@ class SignUpForm(UserCreationForm):
 
     class Meta:
         model = User
-        fields = ('email', 'first_name', 'last_name', 'password', )
+        fields = ('email', 'first_name', 'last_name', )
 
     def clean_email(self):
         email = self.cleaned_data['email'].lower()
