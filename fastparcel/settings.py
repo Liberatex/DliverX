@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'bootstrap4',
     'social_django',
     'core.apps.CoreConfig',  
+    
 ]
 
 MIDDLEWARE = [

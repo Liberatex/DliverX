@@ -15,8 +15,7 @@ def profile_page(request):
         user_form = forms.BasicUserForm(request.POST, instance=request.user)
         if user_form.is_valid():
             user_form.save()
-            return redirect(reverse('customer:profile')
-            )
+            return redirect(reverse('customer:profile'))
     return render(request, 'customer/profile.html', {
         "user_form": user_form
     })
