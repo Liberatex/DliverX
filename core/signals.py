@@ -24,3 +24,5 @@ def send_welcome_email(sender, instance, created, **kwargs):
         [instance.email],
         fail_silently=False,
 )
+
+
