@@ -159,3 +159,5 @@ EMAIL_PORT = 587
 EMAIL_HOST_USER ='liberatexconsulting@gmail.com'
 EMAIL_HOST_PASSWORD = 'WordisGod8.'
 DEFAULT_FROM_EMAIL = 'Fast Parcel <no-reply@fastparcel.localhost>'
+
+FIREBASE_ADMIN_CREDENTAL = os.path.join(BASE_DIR, "fastparcel-83de4-firebase-adminsdk-r184h-112594fd5d.json")

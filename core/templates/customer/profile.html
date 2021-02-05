@@ -1,8 +1,34 @@
 {% extends 'customer/base.html' %}
 {% load bootstrap4 %}
 
-{% block main %}
+{% block head %}
 
+<!-- The core Firebase JS SDK is always required and must be listed first -->
+<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-auth.js"></script>
+
+
+<!-- TODO: Add SDKs for Firebase products that you want to use
+     https://firebase.google.com/docs/web/setup#available-libraries -->
+
+<script>
+  // Your web app's Firebase configuration
+  var firebaseConfig = {
+    apiKey: "AIzaSyBUzw8ilhOCWpsqgMvvyMS7kInJkssf7OY",
+    authDomain: "fastparcel-83de4.firebaseapp.com",
+    projectId: "fastparcel-83de4",
+    storageBucket: "fastparcel-83de4.appspot.com",
+    messagingSenderId: "907124443597",
+    appId: "1:907124443597:web:720c9bb58ace9aab1e9c84"
+  };
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+</script>
+
+{% endblock %}
+
+{% block main %}
+<!-- Basic Information -->
 <div class="card bg-white mt-5 mb-7">
     <b class="text-secondary">Basic Information</b><br />
   <div class="card-body">
@@ -18,7 +44,7 @@
   </div>
 </div>
 
-
+<!-- Password -->
 <div class="card bg-white mt-5 mb-7">
 <b class="text-secondary">Change Password</b><br />
   <div class="card-body">
@@ -30,4 +56,96 @@
     </form>
   </div>
 </div>
+
+<!-- phone number -->
+<div class="card bg-white mt-5 mb-7">
+<b class="text-secondary">Phone Number </b><br />
+      <div class="card-body">
+
+        <div id="recaptcha-container"></div>
+        
+        <div id="get-code" class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Your phone number"> 
+            <div class="input-group-append">
+              <button class="btn btn-warning" type="button">Send Code</button>
+            </div>
+          </div>
+
+        <div id="verify-code" class="input-group mb-3 d-none">
+            <input type="text" class="form-control" placeholder="Verification code"> 
+            <div class="input-group-append">
+              <button class="btn btn-warning" type="button">Verify Code</button>
+            </div>
+      </div>
+    </div>
+    
+    <script>
+
+      function onVerify(idToken) {
+        var form = document.createElement("form");
+        form.method = "POST";
+
+        var form = document.createElement("input");
+        element1_name = "id_token";
+        element1_value = idToken;
+        form.appendChild(element1);
+
+        var form = document.createElement("input");
+        element2_name = "action";
+        element2_value = "update_phone";
+        form.appendChild(element2);
+
+        var form = document.createElement("input");
+        element3_name = "csrfmiddlewaretoken";
+        element3_value = "{{ csrf_token }}";
+        form.appendChild(element3);
+
+        document.body.appendChild(form);
+        form.submit();
+        
+      }
+
+        window.recaptchaVerifier = new firebase.auth.RecaptchaVerifier('recaptcha-container', {
+          'size': 'invisible'
+        });
+
+        $("#get-code button").on('click', function() {
+            const phoneNumber = $("#get-code input").val();
+            console.log(phoneNumber);
+
+            firebase.auth().signInWithPhoneNumber(phoneNumber, window.recaptchaVerifier)
+            .then((confirmationResult) => {
+            // SMS sent. Prompt user to type the code from the message, then sign the
+            // user in with confirmationResult.confirm(code).
+            console.log(confirmationResult);
+            window.confirmationResult = confirmationResult;
+
+            $("#get-code").addClass("d-none");
+            $("#verify").removeClass("d-none");
+    }).catch((error) => {
+      // Error; SMS not sent
+      toast(error.message, 'error');
+    });
+    
+});
+
+$("#verify-code button").on('click', function() {
+    const code = $("#verify-code input").val();
+    console.log(code);
+
+    confirmationResult.confirm(code).then((result) => {
+        // User signed in successfully.
+        const user = result.user;
+        console.log(user.phoneNumber);
+
+        user.getIdToken().then(function(idToken){
+            onVerify(idToken);
+        });
+    }).catch((error) => {
+        // User couldn't sign in (bad verification code?)
+        toast(error.message, 'error');
+        });
+            
+        });
+    </script>
 {% endblock %}
