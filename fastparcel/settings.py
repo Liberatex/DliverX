@@ -160,4 +160,7 @@ EMAIL_HOST_USER ='liberatexconsulting@gmail.com'
 EMAIL_HOST_PASSWORD = 'WordisGod8.'
 DEFAULT_FROM_EMAIL = 'Fast Parcel <no-reply@fastparcel.localhost>'
 
-FIREBASE_ADMIN_CREDENTAL = os.path.join(BASE_DIR, "fastparcel-83de4-firebase-adminsdk-r184h-112594fd5d.json")
+FIREBASE_ADMIN_CREDENTIAL = os.path.join(BASE_DIR, "fastparcel-83de4-firebase-adminsdk-r184h-112594fd5d.json")
+
+STRIPE_API_PUBLIC_KEY = "pk_test_51IKuERI79k4iwNKWkdomSdGIR7Ze3MvqcAtJpJc9d2tc6pwHJwPnWp2MktcE0OBQ3yI88bcu4CoJTXe5gJUhsAnR00WTMuX3k8"
+STRIPE_API_SECRET_KEY = "sk_test_51IKuERI79k4iwNKWjdJhRmyhCSx16jzXov1CrAheVQ2kbeaCuTxq3Abb95MeCLqexEVKknXKrPX3blxmD6oIq2CK00WhWFcgMr"

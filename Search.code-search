@@ -1,0 +1,1743 @@
+# Query: cookie
+# Flags: CaseSensitive WordMatch RegExp
+# ContextLines: 1
+
+625 results - 147 files
+
+venvfastparcel • Lib\site-packages\django\conf\global_settings.py:
+  157  
+  158: # Settings for language cookie
+  159  LANGUAGE_COOKIE_NAME = 'django_language'
+
+  461  SESSION_COOKIE_NAME = 'sessionid'
+  462: # Age of cookie, in seconds (default: 2 weeks).
+  463  SESSION_COOKIE_AGE = 60 * 60 * 24 * 7 * 2
+  464: # A string like "example.com", or None for standard domain cookie.
+  465  SESSION_COOKIE_DOMAIN = None
+  466: # Whether the session cookie should be secure (https:// only).
+  467  SESSION_COOKIE_SECURE = False
+  468: # The path of the session cookie.
+  469  SESSION_COOKIE_PATH = '/'
+
+  471  SESSION_COOKIE_HTTPONLY = 'Strict',
+  472: # Whether to set the flag restricting cookie leaks on cross-site requests.
+  473  # This can be 'Lax', 'Strict', 'None', or False to disable the flag.
+
+  476  SESSION_SAVE_EVERY_REQUEST = False
+  477: # Whether a user's session cookie expires when the Web browser is closed.
+  478  SESSION_EXPIRE_AT_BROWSER_CLOSE = False
+
+  546  
+  547: # Settings for CSRF cookie.
+  548  CSRF_COOKIE_NAME = 'csrftoken'
+
+venvfastparcel • Lib\site-packages\django\conf\locale\af\LC_MESSAGES\django.po:
+  1151  msgid ""
+  1152: "You are seeing this message because this site requires a CSRF cookie when "
+  1153: "submitting forms. This cookie is required for security reasons, to ensure "
+  1154  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ar\LC_MESSAGES\django.po:
+  1258  msgid ""
+  1259: "You are seeing this message because this site requires a CSRF cookie when "
+  1260: "submitting forms. This cookie is required for security reasons, to ensure "
+  1261  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ar_DZ\LC_MESSAGES\django.po:
+  1259  msgid ""
+  1260: "You are seeing this message because this site requires a CSRF cookie when "
+  1261: "submitting forms. This cookie is required for security reasons, to ensure "
+  1262  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ast\LC_MESSAGES\django.po:
+  1130  msgid ""
+  1131: "You are seeing this message because this site requires a CSRF cookie when "
+  1132: "submitting forms. This cookie is required for security reasons, to ensure "
+  1133  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\az\LC_MESSAGES\django.po:
+  1160  msgid ""
+  1161: "You are seeing this message because this site requires a CSRF cookie when "
+  1162: "submitting forms. This cookie is required for security reasons, to ensure "
+  1163  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\be\LC_MESSAGES\django.po:
+  1224  msgid ""
+  1225: "You are seeing this message because this site requires a CSRF cookie when "
+  1226: "submitting forms. This cookie is required for security reasons, to ensure "
+  1227  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\bg\LC_MESSAGES\django.po:
+  1154  msgid ""
+  1155: "You are seeing this message because this site requires a CSRF cookie when "
+  1156: "submitting forms. This cookie is required for security reasons, to ensure "
+  1157  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\bn\LC_MESSAGES\django.po:
+  1113  msgid ""
+  1114: "You are seeing this message because this site requires a CSRF cookie when "
+  1115: "submitting forms. This cookie is required for security reasons, to ensure "
+  1116  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\br\LC_MESSAGES\django.po:
+  1180  msgid ""
+  1181: "You are seeing this message because this site requires a CSRF cookie when "
+  1182: "submitting forms. This cookie is required for security reasons, to ensure "
+  1183  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\bs\LC_MESSAGES\django.po:
+  1133  msgid ""
+  1134: "You are seeing this message because this site requires a CSRF cookie when "
+  1135: "submitting forms. This cookie is required for security reasons, to ensure "
+  1136  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ca\LC_MESSAGES\django.po:
+  1193  msgid ""
+  1194: "You are seeing this message because this site requires a CSRF cookie when "
+  1195: "submitting forms. This cookie is required for security reasons, to ensure "
+  1196  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\cs\LC_MESSAGES\django.po:
+  1221  msgid ""
+  1222: "You are seeing this message because this site requires a CSRF cookie when "
+  1223: "submitting forms. This cookie is required for security reasons, to ensure "
+  1224  "that your browser is not being hijacked by third parties."
+
+  1226  "Tato zpráva se zobrazuje, protože tento web při odesílání formulářů požaduje "
+  1227: "v souboru cookie údaj CSRF, a to z bezpečnostních důvodů, aby se zajistilo, "
+  1228  "že se vašeho prohlížeče nezmocnil někdo další."
+
+  1233  msgstr ""
+  1234: "Pokud má váš prohlížeč soubory cookie vypnuté, žádáme vás o jejich zapnutí, "
+  1235  "alespoň pro tento web nebo pro požadavky typu \"stejný původ\" (same origin)."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\cy\LC_MESSAGES\django.po:
+  1168  msgid ""
+  1169: "You are seeing this message because this site requires a CSRF cookie when "
+  1170: "submitting forms. This cookie is required for security reasons, to ensure "
+  1171  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\da\LC_MESSAGES\django.po:
+  1179  msgid ""
+  1180: "You are seeing this message because this site requires a CSRF cookie when "
+  1181: "submitting forms. This cookie is required for security reasons, to ensure "
+  1182  "that your browser is not being hijacked by third parties."
+  1183  msgstr ""
+  1184: "Du ser denne besked fordi denne webside kræver en CSRF-cookie, når du sender "
+  1185: "formularer. Denne cookie er påkrævet af sikkerhedsmæssige grunde for at "
+  1186  "sikre at din browser ikke bliver kapret af tredjepart."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\de\LC_MESSAGES\django.po:
+  1196  msgid ""
+  1197: "You are seeing this message because this site requires a CSRF cookie when "
+  1198: "submitting forms. This cookie is required for security reasons, to ensure "
+  1199  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\dsb\LC_MESSAGES\django.po:
+  1226  msgid ""
+  1227: "You are seeing this message because this site requires a CSRF cookie when "
+  1228: "submitting forms. This cookie is required for security reasons, to ensure "
+  1229  "that your browser is not being hijacked by third parties."
+  1230  msgstr ""
+  1231: "Wiźiśo toś tu powěźeńku, dokulaž toś to HTTPS-sedło trjeba CSRF-cookie, aby "
+  1232: "formulary wótpósłało. Toś ten cookie jo trěbna z pśicynow wěstoty, aby so "
+  1233  "zawěsćiło, až waš wobglědowak njekaprujo se wót tśeśich."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\el\LC_MESSAGES\django.po:
+  1152  msgid ""
+  1153: "You are seeing this message because this site requires a CSRF cookie when "
+  1154: "submitting forms. This cookie is required for security reasons, to ensure "
+  1155  "that your browser is not being hijacked by third parties."
+  1156  msgstr ""
+  1157: "Βλέπετε αυτό το μήνυμα επειδή αυτή η σελίδα απαιτεί ένα CSRF cookie, όταν "
+  1158: "κατατίθενται φόρμες. Αυτό το cookie είναι απαραίτητο για λόγους ασφαλείας, "
+  1159  "για να εξασφαλιστεί ότι ο browser δεν έχει γίνει hijacked από τρίτους."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\en\LC_MESSAGES\django.po:
+  1431  msgid ""
+  1432: "You are seeing this message because this site requires a CSRF cookie when "
+  1433: "submitting forms. This cookie is required for security reasons, to ensure "
+  1434  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\en_AU\LC_MESSAGES\django.po:
+  1124  msgid ""
+  1125: "You are seeing this message because this site requires a CSRF cookie when "
+  1126: "submitting forms. This cookie is required for security reasons, to ensure "
+  1127  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\en_GB\LC_MESSAGES\django.po:
+  1114  msgid ""
+  1115: "You are seeing this message because this site requires a CSRF cookie when "
+  1116: "submitting forms. This cookie is required for security reasons, to ensure "
+  1117  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\eo\LC_MESSAGES\django.po:
+  1136  msgid ""
+  1137: "You are seeing this message because this site requires a CSRF cookie when "
+  1138: "submitting forms. This cookie is required for security reasons, to ensure "
+  1139  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\es\LC_MESSAGES\django.po:
+  1210  msgid ""
+  1211: "You are seeing this message because this site requires a CSRF cookie when "
+  1212: "submitting forms. This cookie is required for security reasons, to ensure "
+  1213  "that your browser is not being hijacked by third parties."
+  1214  msgstr ""
+  1215: "Estás viendo este mensaje porqué esta web requiere una cookie CSRF cuando se "
+  1216: "envían formularios. Esta cookie se necesita por razones de seguridad, para "
+  1217  "asegurar que tu navegador no ha sido comprometido por terceras partes."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\es_AR\LC_MESSAGES\django.po:
+  1190  msgid ""
+  1191: "You are seeing this message because this site requires a CSRF cookie when "
+  1192: "submitting forms. This cookie is required for security reasons, to ensure "
+  1193  "that your browser is not being hijacked by third parties."
+
+  1195  "Ud. está viendo este mensaje porque este sitio tiene como requerimiento el "
+  1196: "uso de una 'cookie' CSRF cuando se envíen formularios. El hecho de que esta "
+  1197: "'cookie' sea obligatoria es una medida de seguridad para comprobar que su "
+  1198  "browser no está siendo controlado por terceros."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\es_CO\LC_MESSAGES\django.po:
+  1148  msgid ""
+  1149: "You are seeing this message because this site requires a CSRF cookie when "
+  1150: "submitting forms. This cookie is required for security reasons, to ensure "
+  1151  "that your browser is not being hijacked by third parties."
+  1152  msgstr ""
+  1153: "Estás viendo este mensaje porqué esta web requiere una cookie CSRF cuando se "
+  1154: "envían formularios. Esta cookie se necesita por razones de seguridad, para "
+  1155  "asegurar que tu navegador no ha sido comprometido por terceras partes."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\es_MX\LC_MESSAGES\django.po:
+  1140  msgid ""
+  1141: "You are seeing this message because this site requires a CSRF cookie when "
+  1142: "submitting forms. This cookie is required for security reasons, to ensure "
+  1143  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\es_VE\LC_MESSAGES\django.po:
+  1150  msgid ""
+  1151: "You are seeing this message because this site requires a CSRF cookie when "
+  1152: "submitting forms. This cookie is required for security reasons, to ensure "
+  1153  "that your browser is not being hijacked by third parties."
+  1154  msgstr ""
+  1155: "Estás viendo este mensaje porqué esta web requiere una cookie CSRF cuando se "
+  1156: "envían formularios. Esta cookie se necesita por razones de seguridad, para "
+  1157  "asegurar que tu navegador no ha sido comprometido por terceras partes."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\et\LC_MESSAGES\django.po:
+  1185  msgid ""
+  1186: "You are seeing this message because this site requires a CSRF cookie when "
+  1187: "submitting forms. This cookie is required for security reasons, to ensure "
+  1188  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\eu\LC_MESSAGES\django.po:
+  1135  msgid ""
+  1136: "You are seeing this message because this site requires a CSRF cookie when "
+  1137: "submitting forms. This cookie is required for security reasons, to ensure "
+  1138  "that your browser is not being hijacked by third parties."
+  1139  msgstr ""
+  1140: "Formularioa bidaltzean gune honek CSRF cookie bat behar duelako ikusten duzu "
+  1141  "mezu hau. Cookie hau beharrezkoa da segurtasun arrazoiengatik, zure "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\fa\LC_MESSAGES\django.po:
+  1185  msgid ""
+  1186: "You are seeing this message because this site requires a CSRF cookie when "
+  1187: "submitting forms. This cookie is required for security reasons, to ensure "
+  1188  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\fi\LC_MESSAGES\django.po:
+  1161  msgid ""
+  1162: "You are seeing this message because this site requires a CSRF cookie when "
+  1163: "submitting forms. This cookie is required for security reasons, to ensure "
+  1164  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\fr\LC_MESSAGES\django.po:
+  1200  msgid ""
+  1201: "You are seeing this message because this site requires a CSRF cookie when "
+  1202: "submitting forms. This cookie is required for security reasons, to ensure "
+  1203  "that your browser is not being hijacked by third parties."
+  1204  msgstr ""
+  1205: "Vous voyez ce message parce que ce site exige la présence d’un cookie CSRF "
+  1206: "lors de l’envoi de formulaires. Ce cookie est nécessaire pour des raisons de "
+  1207  "sécurité, afin de s’assurer que le navigateur n’ait pas été piraté par un "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\fy\LC_MESSAGES\django.po:
+  1113  msgid ""
+  1114: "You are seeing this message because this site requires a CSRF cookie when "
+  1115: "submitting forms. This cookie is required for security reasons, to ensure "
+  1116  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ga\LC_MESSAGES\django.po:
+  1186  msgid ""
+  1187: "You are seeing this message because this site requires a CSRF cookie when "
+  1188: "submitting forms. This cookie is required for security reasons, to ensure "
+  1189  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\gd\LC_MESSAGES\django.po:
+  1234  msgid ""
+  1235: "You are seeing this message because this site requires a CSRF cookie when "
+  1236: "submitting forms. This cookie is required for security reasons, to ensure "
+  1237  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\gl\LC_MESSAGES\django.po:
+  1126  msgid ""
+  1127: "You are seeing this message because this site requires a CSRF cookie when "
+  1128: "submitting forms. This cookie is required for security reasons, to ensure "
+  1129  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\he\LC_MESSAGES\django.po:
+  1195  msgid ""
+  1196: "You are seeing this message because this site requires a CSRF cookie when "
+  1197: "submitting forms. This cookie is required for security reasons, to ensure "
+  1198  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\hi\LC_MESSAGES\django.po:
+  1130  msgid ""
+  1131: "You are seeing this message because this site requires a CSRF cookie when "
+  1132: "submitting forms. This cookie is required for security reasons, to ensure "
+  1133  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\hr\LC_MESSAGES\django.po:
+  1163  msgid ""
+  1164: "You are seeing this message because this site requires a CSRF cookie when "
+  1165: "submitting forms. This cookie is required for security reasons, to ensure "
+  1166  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\hsb\LC_MESSAGES\django.po:
+  1220  msgid ""
+  1221: "You are seeing this message because this site requires a CSRF cookie when "
+  1222: "submitting forms. This cookie is required for security reasons, to ensure "
+  1223  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\hu\LC_MESSAGES\django.po:
+  1199  msgid ""
+  1200: "You are seeing this message because this site requires a CSRF cookie when "
+  1201: "submitting forms. This cookie is required for security reasons, to ensure "
+  1202  "that your browser is not being hijacked by third parties."
+  1203  msgstr ""
+  1204: "Azért látja ezt az üzenetet, mert ez a weboldal elvárja a CSRF cookie "
+  1205: "elküldését űrlapoknál. Erre a cookie-ra biztonsági okból van szükség annak "
+  1206  "kiszűrésére, hogy harmadik fél eltérítse az ön böngészőjét."
+
+  1211  msgstr ""
+  1212: "Ha kikapcsolta a cookie-kat a böngészőjében, kérjük engedélyezze őket újra, "
+  1213  "legalább erre az oldalra, vagy a \"same-origin\" típusú kérésekre."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\hy\LC_MESSAGES\django.po:
+  1126  msgid ""
+  1127: "You are seeing this message because this site requires a CSRF cookie when "
+  1128: "submitting forms. This cookie is required for security reasons, to ensure "
+  1129  "that your browser is not being hijacked by third parties."
+
+  1131  "Դուք տեսնում եք այս հաղորդագրությունը, քանի որ այս կայքը ձևաթերթերը "
+  1132: "ուղարկելու համար պահանջում է CSRF cookie։ Այն անհրաժեշտ է անվտանգության "
+  1133  "նկատառումներից ելնելով, համոզվելու համար, որ ձեր բրաուզերը չի գտնվում երրորդ "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ia\LC_MESSAGES\django.po:
+  1134  msgid ""
+  1135: "You are seeing this message because this site requires a CSRF cookie when "
+  1136: "submitting forms. This cookie is required for security reasons, to ensure "
+  1137  "that your browser is not being hijacked by third parties."
+  1138  msgstr ""
+  1139: "Tu vide iste message perque iste sito require un cookie CSRF durante le "
+  1140: "submission de formularios. Iste cookie es requirite pro motivos de "
+  1141  "securitate, pro assecurar que tu navigator non es sequestrate per tertie "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\id\LC_MESSAGES\django.po:
+  1155  msgid ""
+  1156: "You are seeing this message because this site requires a CSRF cookie when "
+  1157: "submitting forms. This cookie is required for security reasons, to ensure "
+  1158  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ig\LC_MESSAGES\django.po:
+  1152  msgid ""
+  1153: "You are seeing this message because this site requires a CSRF cookie when "
+  1154: "submitting forms. This cookie is required for security reasons, to ensure "
+  1155  "that your browser is not being hijacked by third parties."
+  1156  msgstr ""
+  1157: "I na-ahụ ozi a n'ihi na saịtị a chọrọ CSRF cookie mgbe ị na-edobe akwụkwọ. "
+  1158: "Achọrọ cookie a maka ebumnuche nchekwa, iji hụ na ndị ọzọ anaghị egbochi ihe "
+  1159  "nchọgharị gị."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\io\LC_MESSAGES\django.po:
+  1124  msgid ""
+  1125: "You are seeing this message because this site requires a CSRF cookie when "
+  1126: "submitting forms. This cookie is required for security reasons, to ensure "
+  1127  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\is\LC_MESSAGES\django.po:
+  1180  msgid ""
+  1181: "You are seeing this message because this site requires a CSRF cookie when "
+  1182: "submitting forms. This cookie is required for security reasons, to ensure "
+  1183  "that your browser is not being hijacked by third parties."
+
+  1185  "Þú ert að fá þessi skilaboð því þetta vefsvæði þarfnast að CSRF kaka (e. "
+  1186: "cookie) sé send þegar form eru send. Þessi kaka er nauðsynleg af "
+  1187  "öryggisástæðum til að ganga úr skugga um að utanaðkomandi aðili sé ekki að "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\it\LC_MESSAGES\django.po:
+  1196  msgid ""
+  1197: "You are seeing this message because this site requires a CSRF cookie when "
+  1198: "submitting forms. This cookie is required for security reasons, to ensure "
+  1199  "that your browser is not being hijacked by third parties."
+  1200  msgstr ""
+  1201: "Stai vedendo questo messaggio perché questo sito richiede un cookie CSRF "
+  1202: "quando invii dei form. Questo cookie è necessario per ragioni di sicurezza, "
+  1203  "per assicurare che il tuo browser non sia stato dirottato da terze parti."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ja\LC_MESSAGES\django.po:
+  1163  msgid ""
+  1164: "You are seeing this message because this site requires a CSRF cookie when "
+  1165: "submitting forms. This cookie is required for security reasons, to ensure "
+  1166  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ka\LC_MESSAGES\django.po:
+  1132  msgid ""
+  1133: "You are seeing this message because this site requires a CSRF cookie when "
+  1134: "submitting forms. This cookie is required for security reasons, to ensure "
+  1135  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\kab\LC_MESSAGES\django.po:
+  1106  msgid ""
+  1107: "You are seeing this message because this site requires a CSRF cookie when "
+  1108: "submitting forms. This cookie is required for security reasons, to ensure "
+  1109  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\kk\LC_MESSAGES\django.po:
+  1116  msgid ""
+  1117: "You are seeing this message because this site requires a CSRF cookie when "
+  1118: "submitting forms. This cookie is required for security reasons, to ensure "
+  1119  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\km\LC_MESSAGES\django.po:
+  1091  msgid ""
+  1092: "You are seeing this message because this site requires a CSRF cookie when "
+  1093: "submitting forms. This cookie is required for security reasons, to ensure "
+  1094  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\kn\LC_MESSAGES\django.po:
+  1125  msgid ""
+  1126: "You are seeing this message because this site requires a CSRF cookie when "
+  1127: "submitting forms. This cookie is required for security reasons, to ensure "
+  1128  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ko\LC_MESSAGES\django.po:
+  1168  msgid ""
+  1169: "You are seeing this message because this site requires a CSRF cookie when "
+  1170: "submitting forms. This cookie is required for security reasons, to ensure "
+  1171  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ky\LC_MESSAGES\django.po:
+  1149  msgid ""
+  1150: "You are seeing this message because this site requires a CSRF cookie when "
+  1151: "submitting forms. This cookie is required for security reasons, to ensure "
+  1152  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\lb\LC_MESSAGES\django.po:
+  1108  msgid ""
+  1109: "You are seeing this message because this site requires a CSRF cookie when "
+  1110: "submitting forms. This cookie is required for security reasons, to ensure "
+  1111  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\lt\LC_MESSAGES\django.po:
+  1183  msgid ""
+  1184: "You are seeing this message because this site requires a CSRF cookie when "
+  1185: "submitting forms. This cookie is required for security reasons, to ensure "
+  1186  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\lv\LC_MESSAGES\django.po:
+  1201  msgid ""
+  1202: "You are seeing this message because this site requires a CSRF cookie when "
+  1203: "submitting forms. This cookie is required for security reasons, to ensure "
+  1204  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\mk\LC_MESSAGES\django.po:
+  1156  msgid ""
+  1157: "You are seeing this message because this site requires a CSRF cookie when "
+  1158: "submitting forms. This cookie is required for security reasons, to ensure "
+  1159  "that your browser is not being hijacked by third parties."
+  1160  msgstr ""
+  1161: "Ја гледате оваа порака бидејќи овој сајт бара CSRF колаче (cookie) за да се "
+  1162  "поднесуваат форми. Ова колаче е потребно од безбедносни причини, за да се "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ml\LC_MESSAGES\django.po:
+  1155  msgid ""
+  1156: "You are seeing this message because this site requires a CSRF cookie when "
+  1157: "submitting forms. This cookie is required for security reasons, to ensure "
+  1158  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\mn\LC_MESSAGES\django.po:
+  1139  msgid ""
+  1140: "You are seeing this message because this site requires a CSRF cookie when "
+  1141: "submitting forms. This cookie is required for security reasons, to ensure "
+  1142  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\mr\LC_MESSAGES\django.po:
+  1107  msgid ""
+  1108: "You are seeing this message because this site requires a CSRF cookie when "
+  1109: "submitting forms. This cookie is required for security reasons, to ensure "
+  1110  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\my\LC_MESSAGES\django.po:
+  1092  msgid ""
+  1093: "You are seeing this message because this site requires a CSRF cookie when "
+  1094: "submitting forms. This cookie is required for security reasons, to ensure "
+  1095  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\nb\LC_MESSAGES\django.po:
+  1179  msgid ""
+  1180: "You are seeing this message because this site requires a CSRF cookie when "
+  1181: "submitting forms. This cookie is required for security reasons, to ensure "
+  1182  "that your browser is not being hijacked by third parties."
+  1183  msgstr ""
+  1184: "Du ser denne meldingen fordi denne nettsiden krever en CSRF-cookie når du "
+  1185  "sender inn skjemaer. Denne informasjonskapselen er nødvendig av "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ne\LC_MESSAGES\django.po:
+  1143  msgid ""
+  1144: "You are seeing this message because this site requires a CSRF cookie when "
+  1145: "submitting forms. This cookie is required for security reasons, to ensure "
+  1146  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\nl\LC_MESSAGES\django.po:
+  1190  msgid ""
+  1191: "You are seeing this message because this site requires a CSRF cookie when "
+  1192: "submitting forms. This cookie is required for security reasons, to ensure "
+  1193  "that your browser is not being hijacked by third parties."
+  1194  msgstr ""
+  1195: "U ziet deze melding, omdat deze website vereist dat een CSRF-cookie wordt "
+  1196: "meegestuurd bij het verzenden van formulieren. Dit cookie is om "
+  1197  "veiligheidsredenen vereist om er zeker van te zijn dat uw browser niet door "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\nn\LC_MESSAGES\django.po:
+  1116  msgid ""
+  1117: "You are seeing this message because this site requires a CSRF cookie when "
+  1118: "submitting forms. This cookie is required for security reasons, to ensure "
+  1119  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\os\LC_MESSAGES\django.po:
+  1128  msgid ""
+  1129: "You are seeing this message because this site requires a CSRF cookie when "
+  1130: "submitting forms. This cookie is required for security reasons, to ensure "
+  1131  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\pa\LC_MESSAGES\django.po:
+  1108  msgid ""
+  1109: "You are seeing this message because this site requires a CSRF cookie when "
+  1110: "submitting forms. This cookie is required for security reasons, to ensure "
+  1111  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\pl\LC_MESSAGES\django.po:
+  1248  msgid ""
+  1249: "You are seeing this message because this site requires a CSRF cookie when "
+  1250: "submitting forms. This cookie is required for security reasons, to ensure "
+  1251  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\pt\LC_MESSAGES\django.po:
+  1137  msgid ""
+  1138: "You are seeing this message because this site requires a CSRF cookie when "
+  1139: "submitting forms. This cookie is required for security reasons, to ensure "
+  1140  "that your browser is not being hijacked by third parties."
+  1141  msgstr ""
+  1142: "Está a ver esta mensagem porque este site requer um cookie CSRF quando "
+  1143: "submete formulários. Este cookie é requirido por razões de segurança, para "
+  1144  "garantir que o seu browser não está a ser \"raptado\" por terceiros."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\pt_BR\LC_MESSAGES\django.po:
+  1204  msgid ""
+  1205: "You are seeing this message because this site requires a CSRF cookie when "
+  1206: "submitting forms. This cookie is required for security reasons, to ensure "
+  1207  "that your browser is not being hijacked by third parties."
+  1208  msgstr ""
+  1209: "Você está vendo esta mensagem, porque este site requer um cookie CSRF no "
+  1210: "envio de formulários. Este cookie é necessário por razões de segurança, para "
+  1211  "garantir que o seu browser não está sendo sequestrado por terceiros."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ro\LC_MESSAGES\django.po:
+  1168  msgid ""
+  1169: "You are seeing this message because this site requires a CSRF cookie when "
+  1170: "submitting forms. This cookie is required for security reasons, to ensure "
+  1171  "that your browser is not being hijacked by third parties."
+  1172  msgstr ""
+  1173: "Vedeți acest mesaj deoarece această pagină web necesită un cookie CSRF la "
+  1174: "trimiterea formularelor. Acest cookie este necesar din motive de securitate, "
+  1175  "pentru a se asigura că browserul nu este deturnat de terți."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ru\LC_MESSAGES\django.po:
+  1249  msgid ""
+  1250: "You are seeing this message because this site requires a CSRF cookie when "
+  1251: "submitting forms. This cookie is required for security reasons, to ensure "
+  1252  "that your browser is not being hijacked by third parties."
+
+  1254  "Вы видите это сообщение, потому что данный сайт требует, чтобы при отправке "
+  1255: "форм была отправлена и CSRF-cookie. Данный тип cookie необходим по "
+  1256  "соображениям безопасности, чтобы убедиться, что ваш браузер не был взломан и "
+
+  1262  msgstr ""
+  1263: "Если в вашем браузере отключены cookie, пожалуйста, включите эту функцию "
+  1264  "вновь, по крайней мере для этого сайта, или для \"same-orign\" запросов."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sk\LC_MESSAGES\django.po:
+  1177  msgid ""
+  1178: "You are seeing this message because this site requires a CSRF cookie when "
+  1179: "submitting forms. This cookie is required for security reasons, to ensure "
+  1180  "that your browser is not being hijacked by third parties."
+  1181  msgstr ""
+  1182: "Túto správu vidíte, pretože táto lokalita vyžaduje CSRF cookie pri "
+  1183: "odosielaní formulárov. Toto cookie je potrebné na zabezpečenie toho, že váš "
+  1184  "prehliadač nie je zneužitý - \"hijack\"."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sl\LC_MESSAGES\django.po:
+  1180  msgid ""
+  1181: "You are seeing this message because this site requires a CSRF cookie when "
+  1182: "submitting forms. This cookie is required for security reasons, to ensure "
+  1183  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sq\LC_MESSAGES\django.po:
+  1187  msgid ""
+  1188: "You are seeing this message because this site requires a CSRF cookie when "
+  1189: "submitting forms. This cookie is required for security reasons, to ensure "
+  1190  "that your browser is not being hijacked by third parties."
+  1191  msgstr ""
+  1192: "Këtë mesazh po e shihni ngaqë ky sajt lyp një cookie CSRF, kur parashtrohen "
+  1193: "formularë. Kjo cookie është e domosdoshme për arsye sigurie, për të bërë të "
+  1194  "mundur që shfletuesi juaj të mos komprometohet nga palë të treta."
+
+  1199  msgstr ""
+  1200: "Nëse e keni formësuar shfletuesin tuaj të çaktivizojë cookie-t, ju lutemi, "
+  1201  "riaktivizojini, të paktën për këtë sajt, ose për kërkesa “same-origin”."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sr\LC_MESSAGES\django.po:
+  1200  msgid ""
+  1201: "You are seeing this message because this site requires a CSRF cookie when "
+  1202: "submitting forms. This cookie is required for security reasons, to ensure "
+  1203  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sr_Latn\LC_MESSAGES\django.po:
+  1165  msgid ""
+  1166: "You are seeing this message because this site requires a CSRF cookie when "
+  1167: "submitting forms. This cookie is required for security reasons, to ensure "
+  1168  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sv\LC_MESSAGES\django.po:
+  1144  msgid ""
+  1145: "You are seeing this message because this site requires a CSRF cookie when "
+  1146: "submitting forms. This cookie is required for security reasons, to ensure "
+  1147  "that your browser is not being hijacked by third parties."
+  1148  msgstr ""
+  1149: "Du ser detta meddelande eftersom denna sida kräver en CSRF-cookie när "
+  1150: "formulär skickas. Denna cookie krävs av säkerhetsskäl, för att säkerställa "
+  1151  "att din webbläsare inte kapats."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\sw\LC_MESSAGES\django.po:
+  1114  msgid ""
+  1115: "You are seeing this message because this site requires a CSRF cookie when "
+  1116: "submitting forms. This cookie is required for security reasons, to ensure "
+  1117  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ta\LC_MESSAGES\django.po:
+  1125  msgid ""
+  1126: "You are seeing this message because this site requires a CSRF cookie when "
+  1127: "submitting forms. This cookie is required for security reasons, to ensure "
+  1128  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\te\LC_MESSAGES\django.po:
+  1128  msgid ""
+  1129: "You are seeing this message because this site requires a CSRF cookie when "
+  1130: "submitting forms. This cookie is required for security reasons, to ensure "
+  1131  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\tg\LC_MESSAGES\django.po:
+  1173  msgid ""
+  1174: "You are seeing this message because this site requires a CSRF cookie when "
+  1175: "submitting forms. This cookie is required for security reasons, to ensure "
+  1176  "that your browser is not being hijacked by third parties."
+
+  1178  "Шумо ин хабарро барои он мебинед, ки сомонаи мазкур талаб менамояд, то амали "
+  1179: "равонкунииформа ва CSRF cookie дар якҷоягӣ сурат гирад. Ин намуди 'cookie' "
+  1180  "аз ҷиҳати бехатарӣбарои мутмаин шудани он, ки браузери шумо аз тарафи шахси "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\th\LC_MESSAGES\django.po:
+  1101  msgid ""
+  1102: "You are seeing this message because this site requires a CSRF cookie when "
+  1103: "submitting forms. This cookie is required for security reasons, to ensure "
+  1104  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\tk\LC_MESSAGES\django.po:
+  1178  msgid ""
+  1179: "You are seeing this message because this site requires a CSRF cookie when "
+  1180: "submitting forms. This cookie is required for security reasons, to ensure "
+  1181  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\tr\LC_MESSAGES\django.po:
+  1194  msgid ""
+  1195: "You are seeing this message because this site requires a CSRF cookie when "
+  1196: "submitting forms. This cookie is required for security reasons, to ensure "
+  1197  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\tt\LC_MESSAGES\django.po:
+  1104  msgid ""
+  1105: "You are seeing this message because this site requires a CSRF cookie when "
+  1106: "submitting forms. This cookie is required for security reasons, to ensure "
+  1107  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\udm\LC_MESSAGES\django.po:
+  1092  msgid ""
+  1093: "You are seeing this message because this site requires a CSRF cookie when "
+  1094: "submitting forms. This cookie is required for security reasons, to ensure "
+  1095  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\uk\LC_MESSAGES\django.po:
+  1199  msgid ""
+  1200: "You are seeing this message because this site requires a CSRF cookie when "
+  1201: "submitting forms. This cookie is required for security reasons, to ensure "
+  1202  "that your browser is not being hijacked by third parties."
+
+  1204  "Ви бачите це повідомлення, тому що даний сайт вимагає, щоб при відправці "
+  1205: "форм була відправлена ​​і CSRF-cookie. Даний тип cookie необхідний з міркувань "
+  1206  "безпеки, щоб переконатися, що ваш браузер не був взламаний третьою стороною."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\ur\LC_MESSAGES\django.po:
+  1117  msgid ""
+  1118: "You are seeing this message because this site requires a CSRF cookie when "
+  1119: "submitting forms. This cookie is required for security reasons, to ensure "
+  1120  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\uz\LC_MESSAGES\django.po:
+  1172  msgid ""
+  1173: "You are seeing this message because this site requires a CSRF cookie when "
+  1174: "submitting forms. This cookie is required for security reasons, to ensure "
+  1175  "that your browser is not being hijacked by third parties."
+
+  1177  "Siz ushbu xabarni ko'rmoqdasiz, chunki ushbu sayt formalarni yuborishda CSRF "
+  1178: "cookie ma'lumotlarini talab qiladi. Ushbu cookie ma'lumotlari xavfsizlik "
+  1179  "nuqtai nazaridan, brauzeringizni uchinchi shaxslar tomonidan "
+
+  1185  msgstr ""
+  1186: "Agar siz cookie ma'lumotlarni o'chirib qo'yish uchun brauzeringizni "
+  1187  "konfiguratsiya qilgan bo'lsangiz, iltimos, ushbu sayt yoki \"same-origin\" "
+
+venvfastparcel • Lib\site-packages\django\conf\locale\vi\LC_MESSAGES\django.po:
+  1127  msgid ""
+  1128: "You are seeing this message because this site requires a CSRF cookie when "
+  1129: "submitting forms. This cookie is required for security reasons, to ensure "
+  1130  "that your browser is not being hijacked by third parties."
+
+venvfastparcel • Lib\site-packages\django\conf\locale\zh_Hans\LC_MESSAGES\django.po:
+  1157  msgid ""
+  1158: "You are seeing this message because this site requires a CSRF cookie when "
+  1159: "submitting forms. This cookie is required for security reasons, to ensure "
+  1160  "that your browser is not being hijacked by third parties."
+  1161  msgstr ""
+  1162: "您看到此消息是由于该站点在提交表单时需要一个CSRF cookie。此项是出于安全考虑，"
+  1163  "以确保您的浏览器没有被第三方劫持。"
+
+venvfastparcel • Lib\site-packages\django\conf\locale\zh_Hant\LC_MESSAGES\django.po:
+  1104  msgid ""
+  1105: "You are seeing this message because this site requires a CSRF cookie when "
+  1106: "submitting forms. This cookie is required for security reasons, to ensure "
+  1107  "that your browser is not being hijacked by third parties."
+  1108  msgstr ""
+  1109: "你看到這個訊息，是因為這個網站要求在送出表單包含一個 CSRF cookie。這個 "
+  1110: "cookie 是用於安全用途，保護你的瀏覽器不被第三方挾持。"
+  1111  
+
+venvfastparcel • Lib\site-packages\django\contrib\messages\storage\base.py:
+   9      Represent an actual message that can be stored in any of the supported
+  10:     storage classes (typically session- or cookie-based) and rendered in a view
+  11      or template.
+
+venvfastparcel • Lib\site-packages\django\contrib\messages\storage\cookie.py:
+   51      """
+   52:     Store messages in a cookie.
+   53      """
+
+   56      # HTTP headers. In order to leave some room for other cookies and headers,
+   57:     # restrict the session cookie to 1/2 of 4kb. See #18781.
+   58      max_cookie_size = 2048
+
+   67          """
+   68:         Retrieve a list of messages from the messages cookie. If the
+   69          not_finished sentinel value is found at the end of the message list,
+
+   82          """
+   83:         Either set the cookie with the encoded data if there is any data to
+   84:         store, or delete the cookie.
+   85          """
+
+  102          """
+  103:         Store the messages to a cookie and return a list of any messages which
+  104          could not be stored.
+
+  114              # adds its own overhead, which we must account for.
+  115:             cookie = SimpleCookie()  # create outside the loop
+  116  
+  117              def stored_length(val):
+  118:                 return len(cookie.value_encode(val)[1])
+  119  
+
+venvfastparcel • Lib\site-packages\django\contrib\messages\storage\fallback.py:
+  1  from django.contrib.messages.storage.base import BaseStorage
+  2: from django.contrib.messages.storage.cookie import CookieStorage
+  3  from django.contrib.messages.storage.session import SessionStorage
+
+venvfastparcel • Lib\site-packages\django\contrib\messages\storage\session.py:
+  3  from django.contrib.messages.storage.base import BaseStorage
+  4: from django.contrib.messages.storage.cookie import (
+  5      MessageDecoder, MessageEncoder,
+
+venvfastparcel • Lib\site-packages\django\contrib\sessions\middleware.py:
+  28          If request.session was modified, or if the configuration is to save the
+  29:         session every time, save the changes and set a session cookie or delete
+  30:         the session cookie if the session has been emptied.
+  31          """
+
+  37              return response
+  38:         # First check if we need to delete this cookie.
+  39          # The session should be deleted only if the session is entirely empty.
+
+  58                      expires = http_date(expires_time)
+  59:                 # Save the session data and refresh the client cookie.
+  60                  # Skip session save for 500 responses, refs #3881.
+
+venvfastparcel • Lib\site-packages\django\contrib\sessions\models.py:
+  17  
+  18:     The Django sessions framework is entirely cookie-based. It does
+  19      not fall back to putting session IDs in URLs. This is an intentional
+
+venvfastparcel • Lib\site-packages\django\contrib\sessions\backends\signed_cookies.py:
+  28          """
+  29:         To create a new key, set the modified flag so that the cookie is set
+  30          on the client for the current request.
+
+  36          To save, get the session key as a securely signed string and then set
+  37:         the modified flag so that the cookie is set on the client for the
+  38          current request.
+
+  46          it doesn't matter when you're storing the information in the client's
+  47:         cookie.
+  48          """
+
+  53          To delete, clear the session key and the underlying data structure
+  54:         and set the modified flag so that the cookie is set on the client for
+  55          the current request.
+
+  63          Keep the same data but with a new key. Call save() and it will
+  64:         automatically save a cookie with a new key at the end of the request.
+  65          """
+
+venvfastparcel • Lib\site-packages\django\core\checks\security\csrf.py:
+  16      "MIDDLEWARE, but you have not set CSRF_COOKIE_SECURE to True. "
+  17:     "Using a secure-only CSRF cookie makes it more difficult for network "
+  18      "traffic sniffers to steal the CSRF token.",
+
+venvfastparcel • Lib\site-packages\django\core\checks\security\sessions.py:
+   7      return message + (
+   8:         " Using a secure-only session cookie makes it more difficult for "
+   9          "network traffic sniffers to hijack user sessions."
+
+  37      return message + (
+  38:         " Using an HttpOnly session cookie makes it more difficult for "
+  39          "cross-site scripting attacks to hijack user sessions."
+
+venvfastparcel • Lib\site-packages\django\http\__init__.py:
+  1: from django.http.cookie import SimpleCookie, parse_cookie
+  2  from django.http.request import (
+
+venvfastparcel • Lib\site-packages\django\http\cookie.py:
+   9  
+  10: def parse_cookie(cookie):
+  11      """
+
+  14      cookiedict = {}
+  15:     for chunk in cookie.split(';'):
+  16          if '=' in chunk:
+
+venvfastparcel • Lib\site-packages\django\http\request.py:
+  163          """
+  164:         Attempt to return a signed cookie. If the signature fails or the
+  165:         cookie has expired, raise an exception, unless the `default` argument
+  166          is provided,  in which case return that value.
+
+venvfastparcel • Lib\site-packages\django\http\response.py:
+   15  from django.core.serializers.json import DjangoJSONEncoder
+   16: from django.http.cookie import SimpleCookie
+   17  from django.utils import timezone
+
+  160          """
+  161:         Set a cookie.
+  162  
+
+  213      def delete_cookie(self, key, path='/', domain=None, samesite=None):
+  214:         # Browsers can ignore the Set-Cookie header if the cookie doesn't use
+  215          # the secure flag and:
+  216:         # - the cookie name starts with "__Host-" or "__Secure-", or
+  217          # - the samesite is "none".
+
+venvfastparcel • Lib\site-packages\django\middleware\cache.py:
+  86          # Don't cache responses that set a user-specific (and maybe security
+  87:         # sensitive) cookie in response to a cookie-less request.
+  88          if not request.COOKIES and response.cookies and has_vary_header(response, 'Cookie'):
+
+venvfastparcel • Lib\site-packages\django\middleware\csrf.py:
+   24  REASON_BAD_REFERER = "Referer checking failed - %s does not match any trusted origins."
+   25: REASON_NO_CSRF_COOKIE = "CSRF cookie not set."
+   26  REASON_BAD_TOKEN = "CSRF token missing or incorrect."
+
+   79      A side effect of calling this function is to make the csrf_protect
+   80:     decorator and the CsrfViewMiddleware add a CSRF cookie and a 'Vary: Cookie'
+   81      header to the outgoing response.  For this reason, you may need to use this
+
+  133      Require a present and correct csrfmiddlewaretoken for POST requests that
+  134:     have a CSRF cookie, and set an outgoing CSRF cookie.
+  135  
+
+  176                  # Cookie token needed to be replaced;
+  177:                 # the cookie needs to be reset.
+  178                  request.csrf_cookie_needs_reset = True
+
+  195              )
+  196:             # Set the Vary header since content varies with the CSRF cookie.
+  197              patch_vary_headers(response, ('Cookie',))
+
+  229                  #
+  230:                 # The attacker will need to provide a CSRF cookie and token, but
+  231                  # that's no problem for a MITM and the session-independent
+
+  254                  # If there isn't a CSRF_COOKIE_DOMAIN, require an exact match
+  255:                 # match on host:port. If not, obey the cookie rules (or those
+  256:                 # for the session cookie, if CSRF_USE_SESSIONS).
+  257                  good_referer = (
+
+  287              if csrf_token is None:
+  288:                 # No CSRF cookie. For POST requests, we insist on a CSRF cookie,
+  289                  # and in this way we can avoid all CSRF attacks, including login
+
+  292  
+  293:             # Check non-cookie token for match.
+  294              request_csrf_token = ""
+
+  324  
+  325:         # Set the CSRF cookie even if it's already set, so we renew
+  326          # the expiry timer.
+
+venvfastparcel • Lib\site-packages\django\test\client.py:
+  328          # This is a minimal valid WSGI environ dictionary, plus:
+  329:         # - HTTP_COOKIE: for cookie support,
+  330          # - REMOTE_ADDR: often useful, see #8551.
+
+  489          # This is a minimal valid ASGI scope, plus:
+  490:         # - headers['cookie'] for cookie support,
+  491          # - 'client' often useful, see #8551.
+
+  504          scope['headers'].append((
+  505:             b'cookie',
+  506              b'; '.join(sorted(
+
+  576          engine = import_module(settings.SESSION_ENGINE)
+  577:         cookie = self.cookies.get(settings.SESSION_COOKIE_NAME)
+  578:         if cookie:
+  579:             return engine.SessionStore(cookie.value)
+  580          session = engine.SessionStore()
+
+  624          request.session.save()
+  625:         # Set the cookie to represent the session.
+  626          session_cookie = settings.SESSION_COOKIE_NAME
+
+  670  
+  671:     Client objects are stateful - they will retain cookie (and
+  672      thus session) details for the lifetime of the Client instance.
+
+  724              response.context = response.context[0]
+  725:         # Update persistent cookie data.
+  726          if response.cookies:
+
+  909              response.context = response.context[0]
+  910:         # Update persistent cookie data.
+  911          if response.cookies:
+
+venvfastparcel • Lib\site-packages\django\utils\cache.py:
+  144  
+  145:         # Preserve cookies as per the cookie specification: "If a proxy server
+  146:         # receives a response which contains a Set-cookie header, it should
+  147:         # propagate the Set-cookie header to the client, regardless of whether
+  148          # the response was 304 (Not Modified) or 200 (OK).
+
+venvfastparcel • Lib\site-packages\django\views\csrf.py:
+  132              "You are seeing this message because this site requires a CSRF "
+  133:             "cookie when submitting forms. This cookie is required for "
+  134              "security reasons, to ensure that your browser is not being "
+
+venvfastparcel • Lib\site-packages\django\views\i18n.py:
+  25      Redirect to a given URL while setting the chosen language in the session
+  26:     (if enabled) and in a cookie. The URL and the language code need to be
+  27      specified in the request parameters.
+
+venvfastparcel • Lib\site-packages\django\views\decorators\csrf.py:
+  35          retval = super().process_view(request, callback, callback_args, callback_kwargs)
+  36:         # Force process_response to send the cookie
+  37          get_token(request)
+
+  43  ensure_csrf_cookie.__doc__ = """
+  44: Use this decorator to ensure that a view sets a CSRF cookie, whether or not it
+  45  uses the csrf_token template tag, or the CsrfViewMiddleware is used.
+
+venvfastparcel • Lib\site-packages\django\views\templates\technical_500.html:
+  410  
+  411:   <h3 id="cookie-info">COOKIES</h3>
+  412    {% if request.COOKIES %}
+
+  429    {% else %}
+  430:     <p>No cookie data</p>
+  431    {% endif %}
+
+venvfastparcel • Lib\site-packages\django\views\templates\technical_500.txt:
+  50  COOKIES:{% for k, v in request_COOKIES_items %}
+  51: {{ k }} = {{ v|stringformat:"r" }}{% empty %} No cookie data{% endfor %}
+  52  
+
+venvfastparcel • Lib\site-packages\Django-3.1.3.dist-info\RECORD:
+  2711  django/contrib/messages/storage/__pycache__/base.cpython-38.pyc,,
+  2712: django/contrib/messages/storage/__pycache__/cookie.cpython-38.pyc,,
+  2713  django/contrib/messages/storage/__pycache__/fallback.cpython-38.pyc,,
+
+  2715  django/contrib/messages/storage/base.py,sha256=Yv87oNn-aAFMatjSmwMJDzMw7rs_ip4F0mBkmiaFPY4,5675
+  2716: django/contrib/messages/storage/cookie.py,sha256=2d3irKauUHjdK0ggRAvkCdFnHoWp8lONnlmN_pO24zc,7266
+  2717  django/contrib/messages/storage/fallback.py,sha256=IbyyZg8cTU-19ZeRg6LndLfRK0SoevDwqKtrqzhVp6c,2095
+
+  4087  django/http/__pycache__/__init__.cpython-38.pyc,,
+  4088: django/http/__pycache__/cookie.cpython-38.pyc,,
+  4089  django/http/__pycache__/multipartparser.cpython-38.pyc,,
+
+  4091  django/http/__pycache__/response.cpython-38.pyc,,
+  4092: django/http/cookie.py,sha256=Zpg6OEW9-dGvr5ByQhlHyGjLJzvNNrnGL1WzolnsM6U,818
+  4093  django/http/multipartparser.py,sha256=NM4hf7m32dD1KRbtGDA8Q8-njTrJtXXk65rJlGL68oo,25082
+
+venvfastparcel • Lib\site-packages\firebase_admin\_token_gen.py:
+   38  
+   39: # Session cookie constants
+   40  COOKIE_ISSUER_PREFIX = 'https://session.firebase.google.com/'
+
+  179      def create_session_cookie(self, id_token, expires_in):
+  180:         """Creates a session cookie from the provided ID token."""
+  181          id_token = id_token.decode('utf-8') if isinstance(id_token, bytes) else id_token
+
+  209                  raise _auth_utils.UnexpectedResponseError(
+  210:                     'Failed to create session cookie.', http_response=http_resp)
+  211              return body.get('sessionCookie')
+
+  228          self.cookie_verifier = _JWTVerifier(
+  229:             project_id=app.project_id, short_name='session cookie',
+  230              operation='verify_session_cookie()',
+
+  239  
+  240:     def verify_session_cookie(self, cookie):
+  241:         return self.cookie_verifier.verify(cookie, self.request)
+  242  
+
+  383  class InvalidSessionCookieError(exceptions.InvalidArgumentError):
+  384:     """The provided string is not a valid Firebase session cookie."""
+  385  
+
+  390  class ExpiredSessionCookieError(InvalidSessionCookieError):
+  391:     """The provided session cookie is expired."""
+  392  
+
+  397  class RevokedSessionCookieError(InvalidSessionCookieError):
+  398:     """The provided session cookie has been revoked."""
+  399  
+
+venvfastparcel • Lib\site-packages\firebase_admin\auth.py:
+  216  def create_session_cookie(id_token, expires_in, app=None):
+  217:     """Creates a new Firebase session cookie from the given ID token and options.
+  218  
+  219:     The returned JWT can be set as a server-side session cookie with a custom cookie policy.
+  220  
+  221      Args:
+  222:         id_token: The Firebase ID token to exchange for a session cookie.
+  223:         expires_in: Duration until the cookie is expired. This can be specified
+  224              as a numeric seconds value or a ``datetime.timedelta`` instance.
+
+  227      Returns:
+  228:         bytes: A session cookie generated from the input parameters.
+  229  
+
+  231          ValueError: If input parameters are invalid.
+  232:         FirebaseError: If an error occurs while creating the cookie.
+  233      """
+
+  239  def verify_session_cookie(session_cookie, check_revoked=False, app=None):
+  240:     """Verifies a Firebase session cookie.
+  241  
+  242:     Accepts a session cookie string, verifies that it is current, and issued
+  243      to this project, and that it was correctly signed by Google.
+
+  245      Args:
+  246:         session_cookie: A session cookie string to verify.
+  247:         check_revoked: Boolean, if true, checks whether the cookie has been revoked (optional).
+  248          app: An App instance (optional).
+
+  254          ValueError: If ``session_cookie`` is a not a string or is empty.
+  255:         InvalidSessionCookieError: If ``session_cookie`` is not a valid Firebase session cookie.
+  256:         ExpiredSessionCookieError: If the specified session cookie has expired.
+  257:         RevokedSessionCookieError: If ``check_revoked`` is ``True`` and the cookie has been revoked.
+  258          CertificateFetchError: If an error occurs while fetching the public key certificates
+  259:             required to verify the session cookie.
+  260      """
+
+  264      if check_revoked:
+  265:         client._check_jwt_revoked(verified_claims, RevokedSessionCookieError, 'session cookie')
+  266      return verified_claims
+
+venvfastparcel • Lib\site-packages\flask\app.py:
+   255      #: sign cookies and other things. Set this to a complex random value
+   256:     #: when you want to use the secure cookie for instance.
+   257      #:
+
+   261  
+   262:     #: The secure cookie uses this for the name of the session cookie.
+   263      #:
+
+  1071          """Creates or opens a new session.  Default implementation stores all
+  1072:         session data in a signed cookie.  This requires that the
+  1073          :attr:`secret_key` is set.  Instead of overriding this method
+
+venvfastparcel • Lib\site-packages\flask\sessions.py:
+    5  
+    6:     Implements cookie based sessions based on itsdangerous.
+    7  
+
+   64      #: data (for example a nested dict) then this must be set to
+   65:     #: ``True`` manually when modifying that data. The session cookie
+   66      #: will only be written to the response if this is ``True``.
+
+  176      def get_cookie_domain(self, app):
+  177:         """Returns the domain that should be set for the session cookie.
+  178  
+
+  208              warnings.warn(
+  209:                 '"{rv}" is not a valid cookie domain, it must contain a ".".'
+  210                  " Add an entry to your hosts file, for example"
+
+  219              warnings.warn(
+  220:                 "The session cookie domain is an IP address. This may not work"
+  221                  " as intended in some browsers. Add an entry to your hosts"
+
+  234      def get_cookie_path(self, app):
+  235:         """Returns the path for which the cookie should be valid.  The
+  236          default implementation uses the value from the ``SESSION_COOKIE_PATH``
+
+  242      def get_cookie_httponly(self, app):
+  243:         """Returns True if the session cookie should be httponly.  This
+  244          currently just returns the value of the ``SESSION_COOKIE_HTTPONLY``
+
+  249      def get_cookie_secure(self, app):
+  250:         """Returns True if the cookie should be secure.  This currently
+  251          just returns the value of the ``SESSION_COOKIE_SECURE`` setting.
+
+  255      def get_cookie_samesite(self, app):
+  256:         """Return ``'Strict'`` or ``'Lax'`` if the cookie should use the
+  257          ``SameSite`` attribute. This currently just returns the value of
+
+  272          """Used by session backends to determine if a ``Set-Cookie`` header
+  273:         should be set for this session cookie for this response. If the session
+  274:         has been modified, the cookie is set. If the session is permanent and
+  275:         the ``SESSION_REFRESH_EACH_REQUEST`` config is true, the cookie is
+  276          always set.
+
+  312      #: the salt that should be applied on top of the secret key for the
+  313:     #: signing of cookie based sessions.
+  314:     salt = "cookie-session"
+  315      #: the hash function to use for the signature.  The default is sha1
+
+  356  
+  357:         # If the session is modified to be empty, remove the cookie.
+  358:         # If the session is empty, return without setting the cookie.
+  359          if not session:
+
+venvfastparcel • Lib\site-packages\gevent\_threading.py:
+  149  
+  150:     def get(self, cookie):
+  151          """Remove and return an item from the queue.
+
+  157                  # after that.
+  158:                 self._not_empty.wait(cookie)
+  159              item = self._queue.popleft()
+
+  163          """
+  164:         Create and return the *cookie* to pass to `get()`.
+  165  
+  166:         Each thread that will use `get` needs a distinct cookie.
+  167          """
+
+venvfastparcel • Lib\site-packages\gevent\threadpool.py:
+  71  
+  72:     # A cookie passed to task_queue.get()
+  73      _task_queue_cookie = None
+
+venvfastparcel • Lib\site-packages\gevent\tests\hosts_file.txt:
+   734  0.0.0.0 ih.constantcontacts.com
+   735: 0.0.0.0 i.kissmetrics.com	# http://www.wired.com/epicenter/2011/07/undeletable-cookie/
+   736  0.0.0.0 ilead.itrack.it
+
+  5337  0.0.0.0 cookiecontainer.blox.pl
+  5338: 0.0.0.0 cookie.pebblemedia.be
+  5339  0.0.0.0 cookingtiprewards.com
+
+venvfastparcel • Lib\site-packages\MarkupSafe-1.1.1.dist-info\METADATA:
+  62      >>> # escape replaces special characters and wraps in Markup
+  63:     >>> escape('<script>alert(document.cookie);</script>')
+  64:     Markup(u'&lt;script&gt;alert(document.cookie);&lt;/script&gt;')
+  65      >>> # wrap in Markup to mark text "safe" and prevent escaping
+
+venvfastparcel • Lib\site-packages\pip\_vendor\distlib\compat.py:
+  390          It detects the encoding from the presence of a utf-8 bom or an encoding
+  391:         cookie as specified in pep-0263.  If both a bom and a cookie are present,
+  392:         but disagree, a SyntaxError will be raised.  If the encoding cookie is an
+  393          invalid charset, raise a SyntaxError.  Note that if a utf-8 bom is found,
+
+venvfastparcel • Lib\site-packages\pip\_vendor\distlib\scripts.py:
+  200          # Python parser starts to read a script using UTF-8 until
+  201:         # it gets a #coding:xxx cookie. The shebang has to be the
+  202:         # first line of a file, the #coding:xxx cookie cannot be
+  203          # written before. So the shebang has to be decodable from
+
+  210          # If the script is encoded to a custom encoding (use a
+  211:         # #coding:xxx cookie), the shebang has to be decodable from
+  212          # the script encoding too.
+
+venvfastparcel • Lib\site-packages\pip\_vendor\requests\cookies.py:
+   28      The code in `cookielib.CookieJar` expects this interface in order to correctly
+   29:     manage cookie policies, i.e., determine whether a cookie can be set, given the
+   30:     domains of the request and the cookie.
+   31  
+
+  146  def remove_cookie_by_name(cookiejar, name, domain=None, path=None):
+  147:     """Unsets a cookie by name, by default over all domains and paths.
+  148  
+
+  151      clearables = []
+  152:     for cookie in cookiejar:
+  153:         if cookie.name != name:
+  154              continue
+  155:         if domain is not None and domain != cookie.domain:
+  156              continue
+  157:         if path is not None and path != cookie.path:
+  158              continue
+  159:         clearables.append((cookie.domain, cookie.path, cookie.name))
+  160  
+
+  165  class CookieConflictError(RuntimeError):
+  166:     """There are two cookies that meet the criteria specified in the cookie jar.
+  167      Use .get and .set and include domain and path args in order to be more specific.
+
+  190          """Dict-like get() that also supports optional domain and path args in
+  191:         order to resolve naming collisions from using one cookie jar over
+  192          multiple domains.
+
+  202          """Dict-like set() that also supports optional domain and path args in
+  203:         order to resolve naming collisions from using one cookie jar over
+  204          multiple domains.
+
+  223          """
+  224:         for cookie in iter(self):
+  225:             yield cookie.name
+  226  
+
+  240          """
+  241:         for cookie in iter(self):
+  242:             yield cookie.value
+  243  
+
+  257          """
+  258:         for cookie in iter(self):
+  259:             yield cookie.name, cookie.value
+  260  
+
+  272          domains = []
+  273:         for cookie in iter(self):
+  274:             if cookie.domain not in domains:
+  275:                 domains.append(cookie.domain)
+  276          return domains
+
+  280          paths = []
+  281:         for cookie in iter(self):
+  282:             if cookie.path not in paths:
+  283:                 paths.append(cookie.path)
+  284          return paths
+
+  292          domains = []
+  293:         for cookie in iter(self):
+  294:             if cookie.domain is not None and cookie.domain in domains:
+  295                  return True
+  296:             domains.append(cookie.domain)
+  297          return False  # there is only one domain in jar
+
+  306          dictionary = {}
+  307:         for cookie in iter(self):
+  308              if (
+  309:                 (domain is None or cookie.domain == domain) and
+  310:                 (path is None or cookie.path == path)
+  311              ):
+  312:                 dictionary[cookie.name] = cookie.value
+  313          return dictionary
+
+  322          """Dict-like __getitem__() for compatibility with client code. Throws
+  323:         exception if there are more than one cookie with name. In that case,
+  324          use the more explicit get() method instead.
+
+  331          """Dict-like __setitem__ for compatibility with client code. Throws
+  332:         exception if there is already a cookie of that name in the jar. In that
+  333          case, use the more explicit set() method instead.
+
+  337      def __delitem__(self, name):
+  338:         """Deletes a cookie given a name. Wraps ``cookielib.CookieJar``'s
+  339          ``remove_cookie_by_name()``.
+
+  342  
+  343:     def set_cookie(self, cookie, *args, **kwargs):
+  344:         if hasattr(cookie.value, 'startswith') and cookie.value.startswith('"') and cookie.value.endswith('"'):
+  345:             cookie.value = cookie.value.replace('\\"', '')
+  346:         return super(RequestsCookieJar, self).set_cookie(cookie, *args, **kwargs)
+  347  
+
+  350          if isinstance(other, cookielib.CookieJar):
+  351:             for cookie in other:
+  352:                 self.set_cookie(copy.copy(cookie))
+  353          else:
+
+  356      def _find(self, name, domain=None, path=None):
+  357:         """Requests uses this method internally to get cookie values.
+  358  
+
+  362  
+  363:         :param name: a string containing name of cookie
+  364:         :param domain: (optional) string containing domain of cookie
+  365:         :param path: (optional) string containing path of cookie
+  366:         :return: cookie.value
+  367          """
+  368:         for cookie in iter(self):
+  369:             if cookie.name == name:
+  370:                 if domain is None or cookie.domain == domain:
+  371:                     if path is None or cookie.path == path:
+  372:                         return cookie.value
+  373  
+
+  379  
+  380:         :param name: a string containing name of cookie
+  381:         :param domain: (optional) string containing domain of cookie
+  382:         :param path: (optional) string containing path of cookie
+  383:         :raises KeyError: if cookie is not found
+  384          :raises CookieConflictError: if there are multiple cookies
+  385              that match name and optionally domain and path
+  386:         :return: cookie.value
+  387          """
+  388          toReturn = None
+  389:         for cookie in iter(self):
+  390:             if cookie.name == name:
+  391:                 if domain is None or cookie.domain == domain:
+  392:                     if path is None or cookie.path == path:
+  393                          if toReturn is not None:  # if there are multiple cookies that meet passed in criteria
+  394                              raise CookieConflictError('There are multiple cookies with name, %r' % (name))
+  395:                         toReturn = cookie.value  # we will eventually return this as long as no cookie conflict
+  396  
+
+  435      new_jar.clear()
+  436:     for cookie in jar:
+  437:         new_jar.set_cookie(copy.copy(cookie))
+  438      return new_jar
+
+  441  def create_cookie(name, value, **kwargs):
+  442:     """Make a cookie from underspecified parameters.
+  443  
+
+  520      if cookie_dict is not None:
+  521:         names_from_jar = [cookie.name for cookie in cookiejar]
+  522          for name in cookie_dict:
+
+venvfastparcel • Lib\site-packages\pip\_vendor\requests\models.py:
+  559      def prepare_cookies(self, cookies):
+  560:         """Prepares the given HTTP cookie data.
+  561  
+
+venvfastparcel • Lib\site-packages\pip\_vendor\requests\sessions.py:
+  339  
+  340:     Provides cookie persistence, connection-pooling, and configuration.
+  341  
+
+venvfastparcel • Lib\site-packages\pip\_vendor\requests\utils.py:
+  423  
+  424:     for cookie in cj:
+  425:         cookie_dict[cookie.name] = cookie.value
+  426  
+
+venvfastparcel • Lib\site-packages\pip\_vendor\urllib3\_collections.py:
+  132      >>> headers.add('Set-Cookie', 'foo=bar')
+  133:     >>> headers.add('set-cookie', 'baz=quxx')
+  134      >>> headers['content-length'] = '7'
+  135:     >>> headers['SET-cookie']
+  136      'foo=bar, baz=quxx'
+
+venvfastparcel • Lib\site-packages\requests\cookies.py:
+   28      The code in `cookielib.CookieJar` expects this interface in order to correctly
+   29:     manage cookie policies, i.e., determine whether a cookie can be set, given the
+   30:     domains of the request and the cookie.
+   31  
+
+  146  def remove_cookie_by_name(cookiejar, name, domain=None, path=None):
+  147:     """Unsets a cookie by name, by default over all domains and paths.
+  148  
+
+  151      clearables = []
+  152:     for cookie in cookiejar:
+  153:         if cookie.name != name:
+  154              continue
+  155:         if domain is not None and domain != cookie.domain:
+  156              continue
+  157:         if path is not None and path != cookie.path:
+  158              continue
+  159:         clearables.append((cookie.domain, cookie.path, cookie.name))
+  160  
+
+  165  class CookieConflictError(RuntimeError):
+  166:     """There are two cookies that meet the criteria specified in the cookie jar.
+  167      Use .get and .set and include domain and path args in order to be more specific.
+
+  190          """Dict-like get() that also supports optional domain and path args in
+  191:         order to resolve naming collisions from using one cookie jar over
+  192          multiple domains.
+
+  202          """Dict-like set() that also supports optional domain and path args in
+  203:         order to resolve naming collisions from using one cookie jar over
+  204          multiple domains.
+
+  223          """
+  224:         for cookie in iter(self):
+  225:             yield cookie.name
+  226  
+
+  240          """
+  241:         for cookie in iter(self):
+  242:             yield cookie.value
+  243  
+
+  257          """
+  258:         for cookie in iter(self):
+  259:             yield cookie.name, cookie.value
+  260  
+
+  272          domains = []
+  273:         for cookie in iter(self):
+  274:             if cookie.domain not in domains:
+  275:                 domains.append(cookie.domain)
+  276          return domains
+
+  280          paths = []
+  281:         for cookie in iter(self):
+  282:             if cookie.path not in paths:
+  283:                 paths.append(cookie.path)
+  284          return paths
+
+  292          domains = []
+  293:         for cookie in iter(self):
+  294:             if cookie.domain is not None and cookie.domain in domains:
+  295                  return True
+  296:             domains.append(cookie.domain)
+  297          return False  # there is only one domain in jar
+
+  306          dictionary = {}
+  307:         for cookie in iter(self):
+  308              if (
+  309:                 (domain is None or cookie.domain == domain) and
+  310:                 (path is None or cookie.path == path)
+  311              ):
+  312:                 dictionary[cookie.name] = cookie.value
+  313          return dictionary
+
+  322          """Dict-like __getitem__() for compatibility with client code. Throws
+  323:         exception if there are more than one cookie with name. In that case,
+  324          use the more explicit get() method instead.
+
+  331          """Dict-like __setitem__ for compatibility with client code. Throws
+  332:         exception if there is already a cookie of that name in the jar. In that
+  333          case, use the more explicit set() method instead.
+
+  337      def __delitem__(self, name):
+  338:         """Deletes a cookie given a name. Wraps ``cookielib.CookieJar``'s
+  339          ``remove_cookie_by_name()``.
+
+  342  
+  343:     def set_cookie(self, cookie, *args, **kwargs):
+  344:         if hasattr(cookie.value, 'startswith') and cookie.value.startswith('"') and cookie.value.endswith('"'):
+  345:             cookie.value = cookie.value.replace('\\"', '')
+  346:         return super(RequestsCookieJar, self).set_cookie(cookie, *args, **kwargs)
+  347  
+
+  350          if isinstance(other, cookielib.CookieJar):
+  351:             for cookie in other:
+  352:                 self.set_cookie(copy.copy(cookie))
+  353          else:
+
+  356      def _find(self, name, domain=None, path=None):
+  357:         """Requests uses this method internally to get cookie values.
+  358  
+
+  362  
+  363:         :param name: a string containing name of cookie
+  364:         :param domain: (optional) string containing domain of cookie
+  365:         :param path: (optional) string containing path of cookie
+  366:         :return: cookie.value
+  367          """
+  368:         for cookie in iter(self):
+  369:             if cookie.name == name:
+  370:                 if domain is None or cookie.domain == domain:
+  371:                     if path is None or cookie.path == path:
+  372:                         return cookie.value
+  373  
+
+  379  
+  380:         :param name: a string containing name of cookie
+  381:         :param domain: (optional) string containing domain of cookie
+  382:         :param path: (optional) string containing path of cookie
+  383:         :raises KeyError: if cookie is not found
+  384          :raises CookieConflictError: if there are multiple cookies
+  385              that match name and optionally domain and path
+  386:         :return: cookie.value
+  387          """
+  388          toReturn = None
+  389:         for cookie in iter(self):
+  390:             if cookie.name == name:
+  391:                 if domain is None or cookie.domain == domain:
+  392:                     if path is None or cookie.path == path:
+  393                          if toReturn is not None:  # if there are multiple cookies that meet passed in criteria
+  394                              raise CookieConflictError('There are multiple cookies with name, %r' % (name))
+  395:                         toReturn = cookie.value  # we will eventually return this as long as no cookie conflict
+  396  
+
+  435      new_jar.clear()
+  436:     for cookie in jar:
+  437:         new_jar.set_cookie(copy.copy(cookie))
+  438      return new_jar
+
+  441  def create_cookie(name, value, **kwargs):
+  442:     """Make a cookie from underspecified parameters.
+  443  
+
+  520      if cookie_dict is not None:
+  521:         names_from_jar = [cookie.name for cookie in cookiejar]
+  522          for name in cookie_dict:
+
+venvfastparcel • Lib\site-packages\requests\models.py:
+  559      def prepare_cookies(self, cookies):
+  560:         """Prepares the given HTTP cookie data.
+  561  
+
+venvfastparcel • Lib\site-packages\requests\sessions.py:
+  339  
+  340:     Provides cookie persistence, connection-pooling, and configuration.
+  341  
+
+venvfastparcel • Lib\site-packages\requests\utils.py:
+  423  
+  424:     for cookie in cj:
+  425:         cookie_dict[cookie.name] = cookie.value
+  426  
+
+venvfastparcel • Lib\site-packages\rest_framework\static\rest_framework\js\coreapi-0.1.1.js:
+  61  function getCookie(cookieName, cookieString) {
+  62:   cookieString = cookieString || window.document.cookie;
+  63    if (cookieString && cookieString !== '') {
+
+  65      for (var i = 0; i < cookies.length; i++) {
+  66:       var cookie = trim(cookies[i]);
+  67:       // Does this cookie string begin with the name we want?
+  68:       if (cookie.substring(0, cookieName.length + 1) === cookieName + '=') {
+  69:         return decodeURIComponent(cookie.substring(cookieName.length + 1));
+  70        }
+
+venvfastparcel • Lib\site-packages\rest_framework\static\rest_framework\js\csrf.js:
+   3  
+   4:   if (document.cookie && document.cookie != '') {
+   5:     var cookies = document.cookie.split(';');
+   6  
+   7      for (var i = 0; i < cookies.length; i++) {
+   8:       var cookie = jQuery.trim(cookies[i]);
+   9  
+  10:       // Does this cookie string begin with the name we want?
+  11:       if (cookie.substring(0, name.length + 1) == (name + '=')) {
+  12:         cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+  13          break;
+
+venvfastparcel • Lib\site-packages\rest_framework\static\rest_framework\js\default.js:
+  20    $('a[data-toggle="tab"]').click(function() {
+  21:     document.cookie = "tabstyle=" + this.name + "; path=/";
+  22    });
+
+venvfastparcel • Lib\site-packages\urllib3\_collections.py:
+  132      >>> headers.add('Set-Cookie', 'foo=bar')
+  133:     >>> headers.add('set-cookie', 'baz=quxx')
+  134      >>> headers['content-length'] = '7'
+  135:     >>> headers['SET-cookie']
+  136      'foo=bar, baz=quxx'
+
+venvfastparcel • Lib\site-packages\werkzeug\_internal.py:
+  315  def _cookie_parse_impl(b):
+  316:     """Lowlevel cookie parsing facility that operates on bytes."""
+  317      i = 0
+
+  382      raise ValueError(
+  383:         "Setting 'domain' for a cookie on a server running locally (ex: "
+  384          "localhost) is not supported by complying browsers. You should "
+
+venvfastparcel • Lib\site-packages\werkzeug\http.py:
+    11      This covers some of the more HTTP centric features of WSGI, some other
+    12:     utilities such as cookie handling are documented in the `werkzeug.utils`
+    13      module.
+
+   894  def cookie_date(expires=None):
+   895:     """Formats the time to ensure compatibility with Netscape's cookie
+   896      standard.
+
+  1090  def parse_cookie(header, charset="utf-8", errors="replace", cls=None):
+  1091:     """Parse a cookie from a string or WSGI environ.
+  1092  
+
+  1097  
+  1098:     :param header: The cookie header as a string, or a WSGI environ dict
+  1099          with a ``HTTP_COOKIE`` key.
+  1100:     :param charset: The charset for the cookie values.
+  1101      :param errors: The error behavior for the charset decoding.
+
+  1151      """Creates a new Set-Cookie header without the ``Set-Cookie`` prefix
+  1152:     The parameters are the same as in the cookie Morsel object in the
+  1153      Python standard library but it accepts unicode data, too.
+
+  1167      :param max_age: should be a number of seconds, or `None` (default) if
+  1168:                     the cookie should last only as long as the client's
+  1169                      browser session.  Additionally `timedelta` objects
+
+  1171      :param expires: should be a `datetime` object or unix timestamp.
+  1172:     :param path: limits the cookie to a given path, per default it will
+  1173                   span the whole domain.
+  1174:     :param domain: Use this if you want to set a cross-domain cookie. For
+  1175:                    example, ``domain=".example.com"`` will set a cookie
+  1176                     that is readable by the domain ``www.example.com``,
+  1177:                    ``foo.example.com`` etc. Otherwise, a cookie will only
+  1178                     be readable by the domain that set it.
+  1179:     :param secure: The cookie will only be available via HTTPS
+  1180:     :param httponly: disallow JavaScript to access the cookie.  This is an
+  1181:                      extension to the cookie standard and probably not
+  1182                       supported by all browsers.
+
+  1188          <cookie_>`_. Set to 0 to disable this check.
+  1189:     :param samesite: Limits the scope of the cookie such that it will
+  1190          only be attached to requests if those requests are same-site.
+  1191  
+  1192:     .. _`cookie`: http://browsercookielimits.squawky.net/
+  1193  
+
+  1255  
+  1256:     # Warn if the final value of the cookie is larger than the limit. If the
+  1257:     # cookie is too large, then it may be silently ignored by the browser,
+  1258      # which can be quite hard to debug.
+
+  1263          warnings.warn(
+  1264:             'The "{key}" cookie is too large: the value was {value_size} bytes'
+  1265              " but the header required {extra_size} extra bytes. The final size"
+
+venvfastparcel • Lib\site-packages\werkzeug\test.py:
+  184  
+  185:     """A cookielib.CookieJar modified to inject and read cookie headers from
+  186      and to wsgi environments, and wsgi application responses.
+
+  200      def extract_wsgi(self, environ, headers):
+  201:         """Extract the server's set-cookie headers as cookies into the
+  202:         cookie jar.
+  203          """
+
+  791         `use_cookies` is new in this version.  Older versions did not provide
+  792:        builtin cookie support.
+  793  
+
+  829      ):
+  830:         """Sets a cookie in the client's cookie jar.  The server name
+  831          is required and has to match the one that is also passed to
+
+  851      def delete_cookie(self, server_name, key, path="/", domain=None):
+  852:         """Deletes a cookie in the test client."""
+  853          self.set_cookie(
+
+venvfastparcel • Lib\site-packages\werkzeug\debug\__init__.py:
+  142  
+  143:     Second item in the resulting tuple is the cookie name for remembering.
+  144      """
+
+  172  
+  173:     # This information only exists to make the cookie unique on the
+  174      # computer, not as a security feature.
+
+  182      # This information is here to make it harder for an attacker to
+  183:     # guess the cookie name.  They are unlikely to be contained anywhere
+  184      # within the unauthenticated debug page.
+
+  294      def pin_cookie_name(self):
+  295:         """The name of the pin cookie."""
+  296          if not hasattr(self, "_pin_cookie"):
+
+  386          """Checks if the request passed the pin test.  This returns `True` if the
+  387:         request is trusted on a pin/cookie basis and returns `False` if not.
+  388:         Additionally if the cookie's stored pin hash is wrong it will return
+  389          `None` so that appropriate action can be taken.
+
+  412  
+  413:         # If the trust return value is `None` it means that the cookie is
+  414          # set but the stored pin hash value is bad.  This means that the
+  415          # pin was changed.  In this case we count a bad auth and unset the
+  416:         # cookie.  This way it becomes harder to guess the cookie name
+  417          # instead of the pin as we still count up failures.
+
+venvfastparcel • Lib\site-packages\werkzeug\wrappers\base_response.py:
+  162  
+  163:     #: Warn if a cookie header exceeds this size. The default, 4093, should be
+  164:     #: safely `supported by most browsers <cookie_>`_. A cookie larger than
+  165      #: this size will still be sent, but it may be ignored or handled
+
+  169      #:
+  170:     #: .. _`cookie`: http://browsercookielimits.squawky.net/
+  171      max_cookie_size = 4093
+
+  438      ):
+  439:         """Sets a cookie. The parameters are the same as in the cookie `Morsel`
+  440          object in the Python standard library but it accepts unicode data, too.
+  441  
+  442:         A warning is raised if the size of the cookie header exceeds
+  443          :attr:`max_cookie_size`, but the header will still be set.
+  444  
+  445:         :param key: the key (name) of the cookie to be set.
+  446:         :param value: the value of the cookie.
+  447          :param max_age: should be a number of seconds, or `None` (default) if
+  448:                         the cookie should last only as long as the client's
+  449                          browser session.
+  450          :param expires: should be a `datetime` object or UNIX timestamp.
+  451:         :param path: limits the cookie to a given path, per default it will
+  452                       span the whole domain.
+  453:         :param domain: if you want to set a cross-domain cookie.  For example,
+  454:                        ``domain=".example.com"`` will set a cookie that is
+  455                         readable by the domain ``www.example.com``,
+  456:                        ``foo.example.com`` etc.  Otherwise, a cookie will only
+  457                         be readable by the domain that set it.
+  458:         :param secure: If `True`, the cookie will only be available via HTTPS
+  459:         :param httponly: disallow JavaScript to access the cookie.  This is an
+  460:                          extension to the cookie standard and probably not
+  461                           supported by all browsers.
+  462:         :param samesite: Limits the scope of the cookie such that it will only
+  463                           be attached to requests if those requests are
+
+  483      def delete_cookie(self, key, path="/", domain=None):
+  484:         """Delete a cookie.  Fails silently if key doesn't exist.
+  485  
+  486:         :param key: the key (name) of the cookie to be deleted.
+  487:         :param path: if the cookie that should be deleted was limited to a
+  488                       path, the path has to be defined here.
+  489:         :param domain: if the cookie that should be deleted was limited to a
+  490                         domain, that domain has to be defined here.
