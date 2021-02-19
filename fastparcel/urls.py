@@ -11,8 +11,11 @@ from core.courier import views as courier_views
 customer_urlpatters = [
     path('', customer_views.home, name="home"),
     path('profile/', customer_views.profile_page, name="profile"),
-    path('payment_method/', customer_views.payment_method_page, name="profile"),
+    path('payment_method/', customer_views.payment_method_page, name="payment_method"),
+    path('create_job/', customer_views.create_job_page, name="create_job"),
+
 ]
+
 
 courier_urlpatters = [
     path('', courier_views.home, name="home")
