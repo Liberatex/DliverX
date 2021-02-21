@@ -3,9 +3,8 @@
 
 {% block head %}
 <script
-      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDPk4CNgJSDCnwI0zZa800_pfo70JvzCwA&callback=initMap" 
-      defer
-></script>
+    src="https://maps.googleapis.com/maps/api/js?key={{ GOOGLE_MAP_API_KEY }}&callback=initMap&libraries=places&v=weekly" 
+      defer></script>
 
 <style>
     #pills-tab a {
@@ -21,7 +20,7 @@
         color:orange;
     }
 
-    #pickup-map {
+    #pickup-map, #delivery-map {
       height: 100%;
     }
 
@@ -29,124 +28,173 @@
 {% endblock %}
 
 {% block content %}
-<div class="container mt-4">
-  <div class="row">
-    <!--LEFT SIDE-->
-    <div class="col-lg-4">
-      <div class="card">
-        <div class="card-header">
-          JOB SUMMARY
-        </div>
-        </div class="card-body">
-            {% if not job %}
-            <p>A summary of your job information will appear here</p>
-            {% else %}
-            <h4>{{ job.name }}</h4>
-            <span>{{ job.quantity }} Item</span><br/>
-            <span>{{ job.get_size_display }} Job</span>
-            {% endif %}     
-          </div>
-        </div>
-      
-    
 
-    <!--RIGHT SIDE-->
-    <div class="col-lg-8">
+
+<div class="container mt-4">
+  <!-- LEFT SIDE -->
+  <div class="row">
+        <div class="col-lg-4">
+          <div class="card">
+            <div class="card-header">
+              JOB SUMMARY
+            </div>
+            </div class="card-body">
+                {% if not job %}
+                <p>A summary of your job information will appear here</p>
+                {% else %}
+                
+                {% if step > 1 %} 
+                <h4>{{ job.name }}</h4>
+                <span>{{ job.quantity }} Item</span><br/>
+                <span>{{ job.get_size_display }} Job</span>
+                {% endif %}
+    
+                {% if step > 2 %} 
+                <hr/>
+                <p class="text-secondary"><small><b>PICKUP</b></small></p>
+                <h4>{{ job.name }}</h4>
+                <span>{{ job.pickup_address }}</span><br />
+                {% endif %}
+
+                {% if step > 3 %} 
+                <hr/>
+                <p class="text-secondary"><small><b>DELIVERY</b></small></p>
+                <h4>{{ job.name }}</h4>
+                <span>{{ job.delivery_address }}</span><br />
+                {% endif %}
+    
+                {% endif %}     
+              </div>
+            </div> 
+
+      <!--RIGHT SIDE-->
+      <div class="col-lg-8">
 
         <!-- Step tabs-->
         <div class="card mb-5">
-            <div class="card-body">
-              
-                <ul class="nav nav-pills nav-justified align-items-center mb-3" id="pills-tab" role="tablist">
-                    <li class="nav-item" role="presentation">
-                      <a class="{% if step == 1 %}active{% endif %}" id="pills-info-tab" data-toggle="pill" href="#pills-info" role="tab" 
-                      aria-controls="pills-home" aria-selected="true">Item Info</a>
-                    </li>
-                    <i class="fas fa-chevron-right"></i>
-                    <li class="nav-item" role="presentation">
-                      <a class="{% if step == 2 %}active{% endif %}"id="pills-pickup-tab" data-toggle="pill" href="#pills-pickup" role="tab" 
-                      aria-controls="pills-pickup" aria-selected="false">Pickup</a>
-                    </li>
-                    <i class="fas fa-chevron-right"></i>
-                    <li class="nav-item" role="presentation">
-                      <a class="{% if step == 3 %}active{% endif %}" id="pills-delivery-tab" data-toggle="pill" href="#pills-delivery" role="tab" 
-                      aria-controls="pills-delivery" aria-selected="false">Delivery</a>
-                    </li>
-                    <i class="fas fa-chevron-right"></i>
-                    <li class="nav-item" role="presentation">
-                        <a class="{% if step == 4 %}active{% endif %}"id="pills-payment-tab" data-toggle="pill" href="#pills-payment" role="tab" 
-                        aria-controls="pills-payment" aria-selected="false">Payment</a>
-                      </li>
-                  </ul>
+        <div class="card-body">
+          
+            <ul class="nav nav-pills nav-justified align-items-center mb-3" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <a class="{% if step == 1 %}active{% endif %}" id="pills-info-tab" data-toggle="pill" href="#pills-info" role="tab" 
+                  aria-controls="pills-home" aria-selected="true">Item Info</a>
+                </li>
+                <i class="fas fa-chevron-right"></i>
+                <li class="nav-item" role="presentation">
+                  <a class="{% if step == 2 %}active{% endif %}"id="pills-pickup-tab" data-toggle="pill" href="#pills-pickup" role="tab" 
+                  aria-controls="pills-pickup" aria-selected="false">Pickup</a>
+                </li>
+                <i class="fas fa-chevron-right"></i>
+                <li class="nav-item" role="presentation">
+                  <a class="{% if step == 3 %}active{% endif %}" id="pills-delivery-tab" data-toggle="pill" href="#pills-delivery" role="tab" 
+                  aria-controls="pills-delivery" aria-selected="false">Delivery</a>
+                </li>
+                <i class="fas fa-chevron-right"></i>
+                <li class="nav-item" role="presentation">
+                    <a class="{% if step == 4 %}active{% endif %}"id="pills-payment-tab" data-toggle="pill" href="#pills-payment" role="tab" 
+                    aria-controls="pills-payment" aria-selected="false">Payment</a>
+                  </li>
+              </ul>
 
-            </div>
-          </div>
-        
-        <!-- Step forms -->
-          <b>CREATE A JOB</b>
-          <div class="tab-content" id="pills-tabContent">
-
-            <!--Step 1-->
-            <div class="tab-pane fade {% if step == 1 %}show active{% endif %}" id="pills-info" role="tabpanel" aria-labelledby="pills-info-tab">
-              <h1>Item Info</h1>
-
-              <form method="POST" enctype="multipart/form-data">
-                <b class="text-secondary">Item Information</b><br/>
-                <div class="card bg-white mt-2 mb-5">
-                  <div class="card-body">
-                    {% csrf_token %}
-                    {% bootstrap_form step1_form %}
-                  </div>
-                </div>
-                <input type="hidden" name="step" value="1">
-                <button type="submit" class="btn btn-warning">Save & Continue</button>
-              </form>
-            </div>
-
-            <!--Step 2-->
-            <div class="tab-pane fade {% if step == 2 %}show active{% endif %}" id="pills-pickup" role="tabpanel" aria-labelledby="pills-pickup-tab">
-              <h1>Pickup</h1>
-
-              <form method="POST" enctype="multipart/form-data">
-                <b class="text-secondary">Pickup Information</b><br/>
-                <div class="card bg-white mt-2 mb-5">
-                  <div class="card-body">
-
-                    <div class="row">
-                      <div class="col-lg-8">
-                        {% csrf_token %}
-                        {% bootstrap_form step2_form exclude='pickup_lat, pickup_lng' %}
-                        <input hidden id="pickup_lat" name="pickup_lat" value={{ job.pickup_lat }}>
-                        <input hidden id="pickup_lng" name="pickup_lng" value={{ job.pickup_lng }}>
-                      </div>
-                      <div class="col-lg-4">
-                        <div id="pickup-map"></div>
-                        <div id="infowindow-content">
-                          <img src="" width="16" height="16" id="place-icon" />
-                          <span id="place-name" class="title"></span><br />
-                          <span id="place-address"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <input type="hidden" name="step" value="2">
-                <input type="button" class="btn btn-outline-warning"
-                onclick="$('#pills-info-tab').tab('show');">Back</button>
-                <button type="submit" class="btn btn-warning">Save & Continue</button>
-              </form>
-            </div>
-
-            <!--Step 3-->
-            <div class="tab-pane fade {% if step == 3 %}show active{% endif %}" id="pills-delivery" role="tabpanel" aria-labelledby="pills-delivery-tab">
-              <h1>Delivery</h1>
-            </div>
-
-            <!--Sstep 4-->
-            <div class="tab-pane fade {% if step == 4 %}show active{% endif %}" id="pills-payment" role="tabpanel" aria-labelledby="pills-payment-tab">
-              <h1>Payment</h1>
           </div>
         </div>
+                <!-- Step forms -->
+                <b>CREATE A JOB</b>
+                <div class="tab-content" id="pills-tabContent">
+
+                  <!--Step 1-->
+                  <div class="tab-pane fade {% if step == 1 %}show active{% endif %}" id="pills-info" role="tabpanel" aria-labelledby="pills-info-tab">
+                    <h1>Item Info</h1>
+
+                    <form method="POST" enctype="multipart/form-data">
+                      <b class="text-secondary">Item Information</b><br/>
+                      <div class="card bg-white mt-2 mb-5">
+                        <div class="card-body">
+                          {% csrf_token %}
+                          {% bootstrap_form step1_form %}
+                        </div>
+                      </div>
+                      <input type="hidden" name="step" value="1">
+                      <button type="submit" class="btn btn-warning">Save & Continue</button>
+                    </form>
+                  </div>
+
+                  <!--Step 2-->
+                  <div class="tab-pane fade {% if step == 2 %}show active{% endif %}" id="pills-pickup" role="tabpanel" aria-labelledby="pills-pickup-tab">
+                    <h1>Pickup</h1>
+
+                    <form method="POST" enctype="multipart/form-data">
+                      <b class="text-secondary">Pickup Information</b><br/>
+                      <div class="card bg-white mt-2 mb-5">
+                        <div class="card-body">
+
+                          <div class="row">
+                            <div class="col-lg-8">
+                              {% csrf_token %}
+                              {% bootstrap_form step2_form exclude='pickup_lat, pickup_lng' %}
+                              <input hidden id="pickup_lat" name="pickup_lat" value={{ job.pickup_lat }}>
+                              <input hidden id="pickup_lng" name="pickup_lng" value={{ job.pickup_lng }}>
+                            </div>
+                            <div class="col-lg-4">
+                              <div id="pickup-map"></div>
+                              <div id="pickup-infowindow-content">
+                                <img src="" width="16" height="16" id="pickup-place-icon" />
+                                <span id="pickup-place-name" class="title"></span><br />
+                                <span id="pickup-place-address"></span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <input type="hidden" name="step" value="2">
+                      <input type="button" class="btn btn-outline-warning"
+                      onclick="$('#pills-info-tab').tab('show');">Back</button>
+                      <button type="submit" class="btn btn-warning">Save & Continue</button>
+                    </form>
+                  </div>
+
+                  <!--Step 3-->
+                  <div class="tab-pane fade {% if step == 3 %}show active{% endif %}" id="pills-delivery" role="tabpanel" aria-labelledby="pills-delivery-tab">
+                    <h1>Delivery</h1>
+
+                    <form method="POST" enctype="multipart/form-data">
+                      <b class="text-secondary">Delivery Information</b><br/>
+                      <div class="card bg-white mt-2 mb-5">
+                        <div class="card-body">
+
+                          <div class="row">
+                            <div class="col-lg-8">
+                              {% csrf_token %}
+                              {% bootstrap_form step3_form exclude='delivery_lat, delivery_lng' %}
+                              <input hidden id="delivery_lat" name="delivery_lat" value={{ job.delivery_lat }}>
+                              <input hidden id="delivery_lng" name="delivery_lng" value={{ job.delivery_lng }}>
+                            </div>
+                            <div class="col-lg-4">
+                              <div id="delivery-map"></div>
+                              <div id="delivery-infowindow-content">
+                                <img src="" width="16" height="16" id="delivery-place-icon" />
+                                <span id="delivery-name" class="title"></span><br />
+                                <span id="delivery-address"></span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <input type="hidden" name="step" value="3">
+                      <input type="button" class="btn btn-outline-warning"
+                      onclick="$('#pills-info-tab').tab('show');">Back</button>
+                      <button type="submit" class="btn btn-warning">Save & Continue</button>
+                    </form>
+                  </div>
+                  
+
+                  <!--Step 4-->
+                  <div class="tab-pane fade {% if step == 4 %}show active{% endif %}" id="pills-payment" role="tabpanel" aria-labelledby="pills-payment-tab">
+                    <h1>Payment</h1>
+                </div>
+                </div>
+
+      
 
     </div>
   <div>
@@ -154,15 +202,29 @@
 
 <script>
   
-function initMap() {
-  const map = new google.maps.Map(document.getElementById("pickup-map"), {
-    center: { lat: 40.749933, lng: -73.98633 },
-    zoom: 13,
-  });
   
+  var pickupLat = parseFloat('{{ job.pickup_lat }}');
+  var pickupLng = parseFloat('{{ job.pickup_lng }}');
 
-  const input = document.getElementById("id_pickup_address");
+  var deliveryLat = parseFloat('{{ job.delivery_lat }}');
+  var deliveryLng = parseFloat('{{ job.delivery_lng }}');
+
+
+function initMapByType(type, initLat, initLng) {
+  const map = new google.maps.Map(document.getElementById(type + "-map"), {
+    center: { lat: initLat || 40.749933, lng: initLng || -73.98633 },
+    zoom: 13,
+  }); 
+  initAutocomplete();
+
+  if (initLat && initLng) {
+    new google.maps.Marker({
+      position: new google.maps.LatLng(initLat, initLng),
+      map: map,
+    })
+  }
   const autocomplete = new google.maps.places.Autocomplete(input);
+  const input = document.getElementById("id_" + type + "_address");
   // Bind the map's bounds (viewport) property to the autocomplete object,
   // so that the autocomplete requests use the current map bounds for the
   // bounds option in the request.
@@ -170,12 +232,13 @@ function initMap() {
   // Set the data fields to return when the user selects a place.
   autocomplete.setFields(["address_components", "geometry", "icon", "name"]);
   const infowindow = new google.maps.InfoWindow();
-  const infowindowContent = document.getElementById("infowindow-content");
+  const infowindowContent = document.getElementById(type + "-infowindow-content");
   infowindow.setContent(infowindowContent);
   const marker = new google.maps.Marker({
     map,
     anchorPoint: new google.maps.Point(0, -29),
   });
+
   autocomplete.addListener("place_changed", () => {
     infowindow.close();
     marker.setVisible(false);
@@ -213,15 +276,25 @@ function initMap() {
       ].join(" ");
     }
 
-    infowindowContent.children["place-icon"].srf = place.icon;
-    infowindowContent.children["place-name"].textContent = place.name;
-    infowindowContent.children["place-address"].textContent = address;
+    infowindowContent.children[type + "-place-icon"].srf = place.icon;
+    infowindowContent.children[type + "-place-name"].textContent = place.name;
+    infowindowContent.children[type + "-place-address"].textContent = address;
     infowindow.open(map, marker);
 
-    $("#pickup_lat").val(place.geometry.location.lat());
-    $("#pickup_lng").val(place.geometry.location.lng());
+    $("#" + type + "_lat").val(place.geometry.location.lat());
+    $("#" + type + "_lng").val(place.geometry.location.lng());
   });
+
+  
 }
+
+function initMap() {
+  initMapByType("delivery", deliveryLat, deliveryLng);
+
+  initMapByType("pickup", pickupLat, pickupLng);
+
+}
+
 </script>
 
 {% endblock %}
