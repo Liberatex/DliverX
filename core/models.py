@@ -80,7 +80,7 @@ class Job(models.Model):
     price = models.FloatField(default=0)
 
     def __str__(self):
-      return self.description
+     return self.description
 
 class Transaction(models.Model):
   stripe_payment_intent_id = models.CharField(max_length=255, unique=True)
