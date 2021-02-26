@@ -34,7 +34,7 @@
         </div>
         </div class="card-body">
             {% if not job %}
-            <p>A summary of your job information will appear here</p>
+           <p>A summary of your job information will appear here</p>
             {% else %}
             
             {% if step > 1 %} 
@@ -58,9 +58,11 @@
             {% endif %}
 
             {% endif %}     
-          </div>
         </div>
       </div>
+    </div>
+    
+  
         
     <!--RIGHT SIDE-->
     <div class="col-lg-8">
@@ -88,7 +90,7 @@
             <li class="nav-item" role="presentation">
                 <a class="{% if step == 4 %}active{% endif %}"id="pills-payment-tab" data-toggle="pill" href="#pills-payment" 
                 role="tab" aria-controls="pills-payment" aria-selected="false">Payment</a>
-              </li>
+            </li>
           </ul>
 
         </div>
@@ -120,45 +122,46 @@
           aria-labelledby="pills-pickup-tab">
           <h1>Pickup</h1>
 
-          <form method="POST" enctype="multipart/form-data">
-            <b class="text-secondary">Pickup Information</b><br/>
-            <div class="card bg-white mt-2 mb-5">
-              <div class="card-body">
+              <form method="POST" enctype="multipart/form-data">
+                <b class="text-secondary">Pickup Information</b><br/>
+                <div class="card bg-white mt-2 mb-5">
+                  <div class="card-body">
 
-            <div class="row">
-              <div class="col-lg-8">
-                {% csrf_token %}
-                {% bootstrap_form step2_form exclude='pickup_lat, pickup_lng' %}
-                <input hidden id="pickup_lat" name="pickup_lat" value={{ job.pickup_lat }}>
-                <input hidden id="pickup_lng" name="pickup_lng" value={{ job.pickup_lng }}>
-              </div>
-              <div class="col-lg-4">
-                <div id="pickup-map"></div>
-                <div id="pickup-infowindow-content">
-                  <img src="" width="16" height="16" id="pickup-place-icon" />
-                  <span id="pickup-place-name" class="title"></span><br />
-                  <span id="pickup-place-address"></span>
+                <div class="row">
+                  <div class="col-lg-8">
+                    {% csrf_token %}
+                    {% bootstrap_form step2_form exclude='pickup_lat, pickup_lng' %}
+                    <input hidden id="pickup_lat" name="pickup_lat" value={{ job.pickup_lat }}>
+                    <input hidden id="pickup_lng" name="pickup_lng" value={{ job.pickup_lng }}>
+                  </div>
+                  <div class="col-lg-4">
+                    <div id="pickup-map"></div>
+                    <div id="pickup-infowindow-content">
+                      <img src="" width="16" height="16" id="pickup-place-icon" />
+                      <span id="pickup-place-name" class="title"></span><br />
+                      <span id="pickup-place-address"></span>
+                    </div>
+                  </div>
+                  
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <input type="hidden" name="step" value="2">
-        <input type="button" class="btn btn-outline-warning"
-          onclick="$('#pills-info-tab').tab('show');">Back</button>
-        <button type="submit" class="btn btn-warning">Save & Continue</button>
+            <input type="hidden" name="step" value="2">
+            <input type="button" class="btn btn-outline-warning"
+              onclick="$('#pills-info-tab').tab('show');">Back</button>
+            <button type="submit" class="btn btn-warning">Save & Continue</button>
           </form>
         </div>
 
         <!--Step 3-->
         <div class="tab-pane fade {% if step == 3 %}show active{% endif %}" id="pills-delivery" role="tabpanel" 
-        aria-labelledby="pills-delivery-tab">
-        <h1>Delivery</h1>
+          aria-labelledby="pills-delivery-tab">
+          <h1>Delivery</h1>
 
-        <form method="POST" enctype="multipart/form-data">
-          <b class="text-secondary">Delivery Information</b><br/>
-          <div class="card bg-white mt-2 mb-5">
-            <div class="card-body">
+          <form method="POST" enctype="multipart/form-data">
+            <b class="text-secondary">Delivery Information</b><br/>
+            <div class="card bg-white mt-2 mb-5">
+              <div class="card-body">
 
                 <div class="row">
                   <div class="col-lg-8">
@@ -186,37 +189,40 @@
         </div>
                 
 
-       <!--Step 4-->
-       <div class="tab-pane fade {% if step == 4 %}show active{% endif %}" id="pills-payment" role="tabpanel" 
-        aria-labelledby="pills-payment-tab">
-        <h1>Payment</h1>
+        <!--Step 4-->
+        <div class="tab-pane fade {% if step == 4 %}show active{% endif %}" id="pills-payment" role="tabpanel" 
+          aria-labelledby="pills-payment-tab">
+          <h1>Payment</h1>
 
-        <form method="POST">
-          <b class="text-secondary">Payment Method</b>
-          <div class="card bg-white mt-2 mb-5">
-            <div class="card-body">
-              {% csrf_token %}
-              <div class="form-group">
-                <label>Your Credit/Debit Card</label>
-                <input class="form-control" value="**** **** **** {{ request.user.customer.stripe_card_last4 }}"
-                  disabled>
-              </div>
-              <div class="form-group">
-                <label>Price</label>
-                <input class="form-control" value="${{ job.price }}" disabled>
+          <form method="POST">
+            <b class="text-secondary">Payment Method</b>
+            <div class="card bg-white mt-2 mb-5">
+              <div class="card-body">
+                {% csrf_token %}
+                <div class="form-group">
+                  <label>Your Credit/Debit Card</label>
+                  <input class="form-control" value="**** **** **** {{ request.user.customer.stripe_card_last4 }}"
+                    disabled>
+                </div>
+                <div class="form-group">
+                  <label>Price</label>
+                  <input class="form-control" value="${{ job.price }}" disabled>
+                </div>
               </div>
             </div>
-          </div>
-          <input type="hidden" name="step" value="4">
+            <input type="hidden" name="step" value="4">
             <button type="button" class="btn btn-outline-warning"
               onclick="$('#pills-delivery-tab').tab('show');">Back</button>
             <button type="submit" class="btn btn-warning">Create Job</button>
-        </form>
-       </div>
-    </div>
+          </form>
+        </div>
 
+      </div>
+    </div>
   </div>
 </div>
+  
+
 
 <script> 
   var pickupLat = parseFloat('{{ job.pickup_lat }}');

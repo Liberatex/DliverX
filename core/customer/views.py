@@ -121,6 +121,19 @@ def create_job_page(request):
     if not current_customer.stripe_payment_method_id:
         return redirect(reverse('customer:payment_method'))
     
+    has_current_job = Job.objects.filter(
+        customer = current_customer,
+        status__in = [
+            Job.PROCESSING_STATUS,
+            Job.PICKING_STATUS,
+            Job.DELIVERING_STATUS
+        ]
+    ).exists()
+
+    if has_current_job:
+        messages.warning(request, "You currently have a processing job.")
+        return redirect(reverse('customer:current_jobs'))
+
     creating_job = Job.objects.filter(customer=current_customer, status=Job.CREATING_STATUS).last()
     step1_form = forms.JobCreateStep1Form(instance=creating_job)
     step2_form = forms.JobCreateStep2Form(instance=creating_job)
@@ -190,6 +203,8 @@ def create_job_page(request):
 
                     creating_job.status = Job.PROCESSING_STATUS
                     creating_job.save()
+
+                    return redirect(reverse('customer:home'))
                         
                 except stripe.error.CardError as e:
                     err = e.error
@@ -208,7 +223,6 @@ def create_job_page(request):
     else:
         current_step = 2
 
-
     return render(request, 'customer/create_job.html', {
         "job": creating_job,
         "step": current_step,
@@ -218,4 +232,40 @@ def create_job_page(request):
         "GOOGLE_MAP_API_KEY": settings.GOOGLE_MAP_API_KEY
 
 
+    })
+
+@login_required(login_url="/sign-in/?next=/customer/")
+def current_jobs_page(request):
+    jobs = Job.objects.filter(
+        customer=request.user.customer,
+        status__in=[
+            Job.PROCESSING_STATUS,
+            Job.PICKING_STATUS,
+            Job.DELIVERING_STATUS
+        ]
+    )
+
+    return render(request, 'customer/jobs.html', {
+        "jobs":jobs
+    })
+
+@login_required(login_url="/sign-in/?next=/customer/")
+def archived_jobs_page(request):
+    jobs = Job.objects.filter(
+        customer=request.user.customer,
+        status__in=[
+            Job.COMPLETED_STATUS,
+            Job.CANCELED_STATUS
+        ]
+    )
+
+    return render(request, 'customer/jobs.html', {
+        "jobs":jobs
+    })
+
+@login_required(login_url="/sign-in/?next=/customer/")
+def job_page(request, job_id):
+    job = Job.objects.get(id=job_id)
+    return render(request, 'customer/job.html', {
+        "job": job
     })
