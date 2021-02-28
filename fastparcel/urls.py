@@ -3,10 +3,11 @@ from django.urls import path, include
 from django.contrib.auth import views as auth_views
 from django.conf import settings
 from django.conf.urls.static import static 
+
 from core import views
 
 from core.customer import views as customer_views
-from core.courier import views as courier_views
+from core.courier import views as courier_views, apis as courier_apis
 
 customer_urlpatters = [
     path('', customer_views.home, name="home"),
@@ -18,13 +19,13 @@ customer_urlpatters = [
     path('jobs/archived/', customer_views.archived_jobs_page, name="archived_jobs"),
     path('jobs/<job_id>/', customer_views.job_page, name="job"),
 
-
-
 ]
 
-
 courier_urlpatters = [
-    path('', courier_views.home, name="home")
+    path('', courier_views.home, name="home"),
+    path('jobs/available/', courier_views.available_jobs_page, name="available_jobs"),
+
+    path('api/jobs/available/', courier_apis.available_jobs_api, name="available_jobs_api")
 ]
 
 
