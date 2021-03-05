@@ -2,29 +2,7 @@
 {% load bootstrap4 %}
 
 {% block head %}
-
-<!-- The core Firebase JS SDK is always required and must be listed first -->
-<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/8.2.1/firebase-auth.js"></script>
-
-
-<!-- TODO: Add SDKs for Firebase products that you want to use
-     https://firebase.google.com/docs/web/setup#available-libraries -->
-
-<script>
-  // Your web app's Firebase configuration
-  var firebaseConfig = {
-    apiKey: "AIzaSyBUzw8ilhOCWpsqgMvvyMS7kInJkssf7OY",
-    authDomain: "fastparcel-83de4.firebaseapp.com",
-    projectId: "fastparcel-83de4",
-    storageBucket: "fastparcel-83de4.appspot.com",
-    messagingSenderId: "907124443597",
-    appId: "1:907124443597:web:720c9bb58ace9aab1e9c84"
-  };
-  // Initialize Firebase
-  firebase.initializeApp(firebaseConfig);
-</script>
-
+{% include 'load_firebase.html' %}
 {% endblock %}
 
 {% block main %}

@@ -1,7 +1,7 @@
 import requests
 import stripe
 import firebase_admin
-from firebase_admin import credentials, auth
+from firebase_admin import credentials, auth, messaging
 
 from django.shortcuts import render, redirect
 from django.contrib.auth.decorators import login_required
@@ -203,6 +203,29 @@ def create_job_page(request):
 
                     creating_job.status = Job.PROCESSING_STATUS
                     creating_job.save()
+
+                    #Send Push Notification to all Couriers
+                    couriers = Courier.objects.all()
+                    registration_tokens = [i.fcm_token for i in couriers if i.fcm_token]
+
+                    message = messaging.MulticastMessage(
+                        notification=messaging.Notification(
+                            title = creating.job.name,
+                            body = creating_job.description,
+                        ),
+
+                        webpush = messaging.WebpushConfig(
+                            notification = messaging.WebpushNotification(
+                                icon = creating_job.photo.url,
+                            ),
+                            fcm_options = messaging.WebpushFCMOptions(
+                                link = settings.NOTIFICATION_URL + reverse('courier:available_jobs'),
+                            ),
+                        ),
+                        tokens = registration_tokens
+                    )
+                    respsonse = messaging.send_multicast(message)
+                    print('{0} messages were sent successfully'.format(response.success))
 
                     return redirect(reverse('customer:home'))
                         

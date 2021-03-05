@@ -26,7 +26,7 @@ SECRET_KEY = '(t12e2lhxk_pvalje$$+_+x703u#e+2g6a=6v47mx#yi8h7$92'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*',]
 
 
 # Application definition
@@ -170,3 +170,5 @@ GOOGLE_MAP_API_KEY = "AIzaSyDg6uNAq6_2kwNr-skFJ3hSMghtGT8Pn8w"
 PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
+
+NOTIFICATION_URL = "http://1c43ac9827fd.ngrok.io"
