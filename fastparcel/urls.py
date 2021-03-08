@@ -5,7 +5,7 @@ from django.conf import settings
 from django.conf.urls.static import static 
 from django.views.generic import TemplateView
 
-from core import views
+from core import views, consumers
 
 from core.customer import views as customer_views
 from core.courier import views as courier_views, apis as courier_apis
@@ -38,9 +38,6 @@ courier_urlpatters = [
     path('api/jobs/available/', courier_apis.available_jobs_api, name="available_jobs_api"),
     path('api/jobs/current/<id>/update/', courier_apis.current_job_update_api, name="current_job_update_api"),
     path('api/fcm-token/update/', courier_apis.fcm_token_update_api, name="fcm_token_update_api"),
-
-
-
 ]
 
 urlpatterns = [  
@@ -59,8 +56,13 @@ urlpatterns = [
     path('courier/', include((courier_urlpatters, 'courier'))),
     path('firebase-messaging-sw.js', (TemplateView.as_view(template_name="firebase-messaging-sw.js", content_type="application/javascript",))),
 
-
 ]
+
+
+websocket_urlpatterns = [
+   path('ws/jobs/<job_id>/', consumers.JobConsumer.as_asgi()) 
+]
+
  
 if settings.DEBUG: 
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

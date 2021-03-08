@@ -200,7 +200,6 @@ def create_job_page(request):
                         job = creating_job,
                         amount = creating_job.price,
                     )
-
                     creating_job.status = Job.PROCESSING_STATUS
                     creating_job.save()
 
@@ -209,11 +208,10 @@ def create_job_page(request):
                     registration_tokens = [i.fcm_token for i in couriers if i.fcm_token]
 
                     message = messaging.MulticastMessage(
-                        notification=messaging.Notification(
-                            title = creating.job.name,
+                        notification = messaging.Notification(
+                            title = creating_job.name,
                             body = creating_job.description,
                         ),
-
                         webpush = messaging.WebpushConfig(
                             notification = messaging.WebpushNotification(
                                 icon = creating_job.photo.url,
@@ -225,7 +223,7 @@ def create_job_page(request):
                         tokens = registration_tokens
                     )
                     respsonse = messaging.send_multicast(message)
-                    print('{0} messages were sent successfully'.format(response.success))
+                    print('{0} messages were sent successfully'.format(response.success_count))
 
                     return redirect(reverse('customer:home'))
                         

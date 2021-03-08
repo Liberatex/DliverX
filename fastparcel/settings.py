@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'bootstrap4',
     'social_django',
     'core.apps.CoreConfig',  
+    'channels',
     
 ]
 
@@ -171,4 +172,6 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "http://1c43ac9827fd.ngrok.io"
+NOTIFICATION_URL = "https://edc460b37f6d.ngrok.io"
+
+ASGI_APPLICATION = "fastparcel.asgi.application"
