@@ -175,3 +175,10 @@ PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWu
 NOTIFICATION_URL = "https://edc460b37f6d.ngrok.io"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
+
+# Channels
+CHANNEL_LAYERS = {
+    "default": {
+        "BACKEND": "channels.layers.InMemoryChannelLayer"
+   }
+}

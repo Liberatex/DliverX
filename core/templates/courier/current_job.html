@@ -76,33 +76,34 @@ function calculateAndDisplayRoute(map, directionsService, directionsRenderer) {
       "ws://" + window.location.host + "/ws/jobs/{{ job.id }}/"
     );
 
-    navigator.geolocation.watchPosition(pos => {
-      var courierPosition = new google.maps.LatLng(pos.coords.latitude, pos.coords.longitude);
+    navigator.geolocation.watchPosition(
+      pos => {
+        var courierPosition = new google.maps.LatLng(pos.coords.latitude, pos.coords.longitude);
 
-      if (!window.courierMarker) {
-       window.courierMarker = new google.maps.Marker({
-         position: courierPosition,
-         map,
-         icon: "{% static 'img/courier.png' %}"  
-       });
-      } else {
-        window.courierMarker.setPosition(courierPosition);  
-      }
+        if (!window.courierMarker) {
+          window.courierMarker = new google.maps.Marker({
+            position: courierPosition,
+            map,
+            icon: "{% static 'img/courier.png' %}"  
+          });
+        } else {
+          window.courierMarker.setPosition(courierPosition);  
+        }
 
-      map.panTo(courierPosition);
+        map.panTo(courierPosition);
 
-      try {
-        jobSocket.send(JSON.stringify({
-          job: {
-            courier_lat: pos.coords.latitude,
-            courier_lng: pos.coords.longitude,
-          }
-        }))
-      } catch (error){
-        console. log(error);
-      }
-    },
-    pos => console.log(pos))  
+        try {
+          jobSocket.send(JSON.stringify({
+            job: {
+              courier_lat: pos.coords.latitude,
+              courier_lng: pos.coords.longitude,
+            }
+          }))
+        } catch (error){
+          console.log(error);
+        }
+      },
+      pos => console.log(pos))  
   } 
 </script>
 

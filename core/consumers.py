@@ -1,26 +1,53 @@
 import json
+from asgiref.sync import async_to_sync
 from channels.generic.websocket import WebsocketConsumer
 from . import models
 
 class JobConsumer(WebsocketConsumer):
-    def connect(self):
-        self.accept()
+  def connect(self):
+    self.job_id = self.scope['url_route']['kwargs']['job_id']
+    self.job_group_name = 'job_%s' % self.job_id
 
-    def disconnect(self, close_code):
-        pass
+    # Join room group
+    async_to_sync(self.channel_layer.group_add)(
+        self.job_group_name,
+        self.channel_name
+    )
 
-    def receive(self, text_data):
-        text_data_json = json.loads(text_data)
-        job = text_data_json['job']
+    self.accept()
 
-        # print("Job", job)
+  def disconnect(self, close_code):
+    # Leave room group
+    async_to_sync(self.channel_layer.group_discard)(
+      self.job_group_name,
+      self.channel_name
+    )
 
-        if job.get('courier_lat') and job.get('courier_lng'):
-          self.scope['user'].courier.lat = job['courier_lat']
-          self.scope['user'].courier.lng = job['courier_lng']
-          self.scope['user'].courier.save()  
+  def receive(self, text_data):
+    text_data_json = json.loads(text_data)
+    job = text_data_json['job']
 
+    #print("Job", job)
 
-        # self.send(text_data=json.dumps({
-        #    'message': message
-        # }))
+    if job.get('courier_lat') and job.get('courier_lng'):
+      self.scope['user'].courier.lat = job['courier_lat']
+      self.scope['user'].courier.lng = job['courier_lng']
+      self.scope['user'].courier.save()  
+
+    # Send message to job group
+    async_to_sync(self.channel_layer.group_send)(
+      self.job_group_name,
+      {
+        'type': 'job_update',
+        'job': job
+      }
+    )
+
+  # Receive message from job group
+  def job_update(self, event):
+    job = event ['job']
+
+    # Send message to WebSocket
+    self.send(text_data=json.dumps({
+      'job': job
+    }))
