@@ -73,7 +73,7 @@ function calculateAndDisplayRoute(map, directionsService, directionsRenderer) {
 
   function updateCourierPosition(map) {
     const jobSocket = new WebSocket(
-      "ws://" + window.location.host + "/ws/jobs/{{ job.id }}/"
+      "ws{% if request.get_host != 'localhost:800' %}s{% endif %}://" + window.location.host + "/ws/jobs/{{ job.id }}/"
     );
 
     navigator.geolocation.watchPosition(

@@ -1,0 +1,14 @@
+{
+    "short_name": "Dliver X",
+    "name": "Welcome to Dliver X App",
+    "description": "The best place for shipping",
+    "icons": [
+      {
+        "src": "/static/img/logo.png",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ],
+    "start-url": "/courier/",
+    "display": "standalone"
+}

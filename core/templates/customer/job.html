@@ -96,7 +96,7 @@
   }
 
   const jobSocket = new WebSocket(
-    "ws://" + window.location.host + "/ws/jobs/{{ job.id }}/"
+    "ws{% if request.get_host != 'localhost:800' %}s{% endif %}://" + window.location.host + "/ws/jobs/{{ job.id }}/"
   );
 
   // Execute this function page receives an event from Job Consumer via WebSocket
@@ -112,6 +112,7 @@
 
     if (job.status) {
       $("#job_status").html(job.status);
+      $("form").css("display", "none");
     }
 
     if (job.pickup_photo) {
