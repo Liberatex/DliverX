@@ -172,7 +172,7 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://edc460b37f6d.ngrok.io"
+NOTIFICATION_URL = "https://floating-meadow-12345.herokuapp.com/"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
@@ -182,3 +182,7 @@ CHANNEL_LAYERS = {
         "BACKEND": "channels.layers.InMemoryChannelLayer"
    }
 }
+
+# Activate Django Heroku
+import django_on_heroku
+django_on_heroku.settings(locals())
