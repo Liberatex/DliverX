@@ -24,14 +24,16 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = '(t12e2lhxk_pvalje$$+_+x703u#e+2g6a=6v47mx#yi8h7$92'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = ['*',]
+ALLOWED_HOSTS = ['127.0.0.1', '.herokuapp.com']
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    'whitenoise.runserver_nostatic',
+    'django.contrib.staticfiles',
     'django.contrib.admin',
     'django.contrib.auth',  
     'django.contrib.contenttypes',
@@ -41,13 +43,14 @@ INSTALLED_APPS = [
 
     'bootstrap4',
     'social_django',
-    'core.apps.CoreConfig',  
+    'core.apps.CoreConfig',
+    'django-heroku',  
     'channels',
     
 ]
 
 MIDDLEWARE = [
-    'django.middleware.security.SecurityMiddleware',
+    
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -184,5 +187,6 @@ CHANNEL_LAYERS = {
 }
 
 # Activate Django Heroku
-import django_on_heroku
-django_on_heroku.settings(locals())
+
+import django_heroku
+django_heroku.settings(locals())
