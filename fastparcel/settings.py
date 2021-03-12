@@ -172,8 +172,8 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://floating-meadow-12345.herokuapp.com/"
-
+NOTIFICATION_URL = "https://secret-shore-53066.herokuapp.com/"
+conda install -c conda-forge statsmodels 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
 # Channels
