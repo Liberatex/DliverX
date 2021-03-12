@@ -176,7 +176,7 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://salty-hamlet-44420.herokuapp.com/"
+NOTIFICATION_URL = "https://intense-dawn-03326.herokuapp.com/"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
