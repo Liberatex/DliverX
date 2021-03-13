@@ -26,14 +26,12 @@ SECRET_KEY = '(t12e2lhxk_pvalje$$+_+x703u#e+2g6a=6v47mx#yi8h7$92'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['127.0.0.1', '.herokuapp.com']
+ALLOWED_HOSTS = ['*',]
 
 
 # Application definition
 
 INSTALLED_APPS = [
-    'whitenoise.runserver_nostatic',
-    'django.contrib.staticfiles',
     'django.contrib.admin',
     'django.contrib.auth',  
     'django.contrib.contenttypes',
@@ -43,15 +41,13 @@ INSTALLED_APPS = [
 
     'bootstrap4',
     'social_django',
-    'core.apps.CoreConfig',
-    'django-heroku',  
+    'core.apps.CoreConfig',  
     'channels',
-    
     
 ]
 
 MIDDLEWARE = [
-    
+    'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -176,7 +172,7 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://intense-dawn-03326.herokuapp.com/"
+NOTIFICATION_URL = "https://glacial-inlet-81972.herokuapp.com/"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
