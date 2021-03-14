@@ -172,7 +172,7 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://rocky-oasis-27170.herokuapp.com/"
+NOTIFICATION_URL = "https://calm-woodland-05856.herokuapp.com/"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
