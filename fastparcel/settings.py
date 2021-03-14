@@ -180,7 +180,7 @@ ASGI_APPLICATION = "fastparcel.asgi.application"
 CHANNEL_LAYERS = {
     "default": {
         "BACKEND": "channels.layers.InMemoryChannelLayer"
-   }
+    }
 }
 
 # Activate Django Heroku
