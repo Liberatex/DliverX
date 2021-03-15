@@ -90,7 +90,6 @@ sqlparse==0.4.1
 stripe==2.55.1
 toml==0.10.2
 Twisted==21.2.0
-twisted-iocpsupport==1.0.1
 txaio==21.2.1
 uritemplate==3.0.1
 urllib3==1.26.2
