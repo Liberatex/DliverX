@@ -1,1 +1,2 @@
-web: gunicorn fastparcel.wsgi 
+web gunicorn fastparcel.wsgi --log-file -
+
