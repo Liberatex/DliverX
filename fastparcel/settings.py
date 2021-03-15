@@ -187,8 +187,5 @@ CHANNEL_LAYERS = {
 
 # Activate Django Heroku
 
-import django_heroku
 django_heroku.settings(locals())
 
-import django_heroku
-TEST_RUNNER = 'django_heroku.HerokuDiscoverRunner'
