@@ -182,8 +182,11 @@ ASGI_APPLICATION = "fastparcel.asgi.application"
 # Channels
 CHANNEL_LAYERS = {
     "default": {
-        "BACKEND": "channels.layers.InMemoryChannelLayer"
-    }
+        'BACKEND': 'channels_redis.core.RedisChannelLayer',
+        'CONFIG': {
+            "hosts": ['redis://:pb7b0d05064e9683838f1fe5c7d77a9416c71b3e336eec5efe60a0785388c17b2@ec2-18-208-66-227.compute-1.amazonaws.com:31029']
+        },
+    },
 }
 
 # Activate Django Heroku
