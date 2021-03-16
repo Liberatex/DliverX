@@ -27,6 +27,7 @@ SECRET_KEY = '(t12e2lhxk_pvalje$$+_+x703u#e+2g6a=6v47mx#yi8h7$92'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
+DEBUG_PROPAGATE_EXCEPTIONS = True
 
 ALLOWED_HOSTS = ['*',]
 
