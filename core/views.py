@@ -29,3 +29,5 @@ def sign_up(request):
 def home(request):
     return render(request, 'home.html')
 
+    
+
