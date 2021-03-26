@@ -1,12 +1,10 @@
 {% extends 'courier/base.html' %}
 
-{% block head %}
-<head>
-  <nav class="navbar {% if not request.user.is_authenticated %} navbar-expand-lg {% endif %} navbar-light bg-warning">
+
+<nav class="navbar {% if not request.user.is_authenticated %} navbar-expand-lg {% endif %} navbar-light bg-warning">
     <a class="navbar-brand" href="/">DliverX</a> 
 
-</head>
-
+{% block head %}
 
 <script 
   src="https://maps.googleapis.com/maps/api/js?key={{GOOGLE_MAP_API_KEY}}&callback=initMap&libraries=places&v=weekly"
