@@ -2,7 +2,12 @@
 {% load static %}
 
 {% block content %}
-  <nav class="navbar {% if not request.user.is_authenticated %} navbar-expand-lg {% endif %} navbar-light bg-warning"><a class="navbar-brand" href="/">DliverX</a> 
+
+<head>
+  <nav class="navbar {% if not request.user.is_authenticated %} navbar-expand-lg {% endif %} navbar-light bg-warning">
+    <a class="navbar-brand" href="/">DliverX</a> 
+
+</head>
 
 <div class="media align-items-center bg-warning p-3">
   <img src="{% static 'img/avatar.png' %}" class="rounded-circle" width="60" height="60">
@@ -27,15 +32,15 @@
   <div class="d-flex text-center">
     <div class="flex-grow-1">
       <h4 class="text-success">${{ total_earnings }}</h4>
-      <span class="text-secondary">Total Earnings</span>
+      <span class="text-secondary"> Total Earnings </span>
     </div>
     <div class="flex-grow-1">
       <h4 class="text-success">{{ total_jobs }} Jobs</h4>
-      <span class="text-secondary">Completed</span>
+      <span class="text-secondary"> Completed </span>
     </div>
     <div class="flex-grow-1">
       <h4 class="text-success">{{ total_miles }} Mi</h4>
-      <span class="text-secondary">Driven</span>
+      <span class="text-secondary"> Driven </span>
     </div>
   </div>
   <hr />  
