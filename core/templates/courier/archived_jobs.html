@@ -15,13 +15,14 @@
 
 {% endblock %}
 
-{% block content %}
-
 <head>
   <nav class="navbar {% if not request.user.is_authenticated %} navbar-expand-lg {% endif %} navbar-light bg-warning">
     <a class="navbar-brand" href="/">DliverX</a> 
 
 </head>
+
+{% block content %}
+
 
 <div class="d-flex flex-column h-100" style="padding-bottom: 60px">
   <div class="text-center">
