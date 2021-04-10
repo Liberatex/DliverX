@@ -160,9 +160,9 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.googlemail.com'
 EMAIL_USE_TLS = True
 EMAIL_PORT = 587
-EMAIL_HOST_USER ='liberatexconsulting@gmail.com'
-EMAIL_HOST_PASSWORD = 'WordisGod8.'
-DEFAULT_FROM_EMAIL = 'Fast Parcel <no-reply@fastparcel.localhost>'
+EMAIL_HOST_USER ='dliverxshipping@gmail.com'
+EMAIL_HOST_PASSWORD = 'Valueisameaningfulexchange'
+DEFAULT_FROM_EMAIL = 'DliverX <no-reply@dliverx.localhost>'
 
 FIREBASE_ADMIN_CREDENTIAL = os.path.join(BASE_DIR, "fastparcel-83de4-firebase-adminsdk-r184h-112594fd5d.json")
 
@@ -175,7 +175,7 @@ PAYPAL_MODE = "sandbox"
 PAYPAL_CLIENT_ID = "ATJeEPxRD21DvKxE0AxJWwFJa_fD3Zpj3EzKLf1nQU09_A1YqeAqgqD8T_9DZFyDwjvUFRdfiGqv2yCe"
 PAYPAL_CLIENT_SECRET = "EPeRkyxanB3xp1saGs-VSVzmEpcLaoFQT8undFSMOawhrFlmo5cy5pWuy8WDFLklpqvmEP70wjKK4nNR"
 
-NOTIFICATION_URL = "https://calm-woodland-05856.herokuapp.com"
+NOTIFICATION_URL = "https://calm-woodland-05856.herokuapp.com/"
 
 ASGI_APPLICATION = "fastparcel.asgi.application"
 
