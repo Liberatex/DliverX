@@ -6,7 +6,7 @@ Built on Django - Python
 Languages in use:
   1. HTML
   2. python 
-  3. javascript
+  3. javaScript
 
 Fetures of this Progressive Web App(PWA) include:
   1. working offline
