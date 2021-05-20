@@ -30,7 +30,7 @@ def sign_up(request):
             user.save()
 
             login(request, user)
-            return redirect('/')
+            return redirect('home.html')
 
     return render(request, 'sign_up.html', {
         'form': form
