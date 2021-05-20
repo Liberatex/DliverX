@@ -12,4 +12,8 @@ class SignUpForm(UserCreationForm):
     model = User
     fields = ('email', 'first_name', 'last_name', 'password1', 'password2')
 
-  
+  def clean_email(self):
+    email = self.cleaned_data['email'].lower()
+    if User.objects.filter(email=email):
+      raise ValidationError("This email already exists.")
+    return email
