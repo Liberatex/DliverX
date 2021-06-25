@@ -1,5 +1,5 @@
 # DliverX
-With an estimated one-third of the global population on lockdown, thousands of small businesses, retailers, or even mom-and-pop shops have moved to the online space. Our new solution for the current pandemic is to build our own On-demand Delivery App with Python/Django and Progressive Web Apps. It is also known as ‘Crowdsourced Shipping’, it is an emerging method of fulfillment that leverages networks of local, non-professional couriers to deliver packages to customers’ doors (faster, cost-effective & more flexible delivery). This helps us build our own On-demand Delivery system.
+On-demand Delivery Application with Python/Django and Progressive Web Apps. It is also known as ‘Crowdsourced Shipping’, it is an emerging method of fulfillment that leverages networks of local, non-professional couriers to deliver packages/products to customers’ doors (faster, cost-effective & more flexible delivery). 
 
 Built on Django - Python
 
@@ -8,13 +8,14 @@ Languages in use:
   2. python 
   3. javaScript
 
-Fetures of this Progressive Web App(PWA) include:
+Some of the Fetures on this Progressive Web App(PWA) include:
   1. working offline
   2. Icon on Home Screen
   3. Sync Data In Background
   4. Send Push Nnotifications
   5. Access Camera
-  6. Access deice location
+  6. Access device location
+  
  
 Benefits of this PWA include:
   1. Very fast: responds quickly to user interractions, and animations
