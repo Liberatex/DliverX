@@ -68,7 +68,7 @@ six==1.15.0
 social-auth-app-django==4.0.0
 social-auth-core==4.0.3
 soupsieve==2.1
-sqlparse==0.4.1
+sqlparse==0.4.2
 stripe==2.55.1
 Twisted==21.2.0
 txaio==21.2.1
