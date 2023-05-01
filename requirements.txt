@@ -22,7 +22,7 @@ django-audiotracks==0.2.4
 django-bootstrap4==2.3.1
 djangorestframework==3.12.2
 firebase-admin==4.4.0
-Flask==1.1.2
+Flask==2.3.2
 gevent==21.1.2
 google-api-core==1.25.1
 google-api-python-client==1.12.8
