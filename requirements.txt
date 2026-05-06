@@ -70,7 +70,7 @@ social-auth-core==4.0.3
 soupsieve==2.1
 sqlparse==0.4.2
 stripe==2.55.1
-Twisted==22.10.0
+Twisted==26.4.0rc2
 txaio==21.2.1
 uritemplate==3.0.1
 urllib3==1.26.5
